@@ -153,6 +153,71 @@ def map_service_group(facility_category: pd.Series) -> pd.Series:
     }
     return facility_category.map(mapping).fillna("Other/unclassified")
 
+def normalize_facility_name(series: pd.Series) -> pd.Series:
+    """Create a lowercase, whitespace-trimmed name helper column (empty string for missing/NA)."""
+    cleaned = series.fillna("").astype(str).str.strip().str.lower()
+    cleaned = cleaned.where(cleaned != "na", "")
+    return cleaned.str.replace(r"\s+", " ", regex=True)
+
+
+def deduplicate_spatial_numpy(
+    df: pd.DataFrame,
+    threshold_deg: float = 0.0003,
+) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """
+    Flag duplicate pairs using vectorized NumPy coordinate differences when two rows share:
+      1) exact same non-empty normalized name,
+      2) same lgu, and
+      3) |lon_i - lon_j| <= threshold_deg AND |lat_i - lat_j| <= threshold_deg (~30m).
+
+    Retains one record per duplicate pair, returns removed records in an audit table
+    with `dedup_flag=True`, and preserves distinct chain branches and unnamed rows.
+    """
+    out = df.copy().reset_index(drop=True)
+    out["norm_name"] = normalize_facility_name(out["name"])
+    out["lgu_clean"] = out["lgu"].fillna("").astype(str).str.strip()
+
+    lon = out["lon"].to_numpy(dtype=np.float64)
+    lat = out["lat"].to_numpy(dtype=np.float64)
+    names = out["norm_name"].to_numpy(dtype=object)
+    lgus = out["lgu_clean"].to_numpy(dtype=object)
+
+    # Vectorized pairwise coordinate deltas: shape (n, n)
+    dlon = np.abs(lon[:, None] - lon[None, :])
+    dlat = np.abs(lat[:, None] - lat[None, :])
+    within_box = (dlon <= threshold_deg) & (dlat <= threshold_deg)
+
+    # Require non-empty normalized name and matching LGU
+    has_name = (names[:, None] != "") & (names[None, :] != "")
+    same_name = has_name & (names[:, None] == names[None, :])
+
+    has_lgu = (lgus[:, None] != "") & (lgus[None, :] != "")
+    same_lgu = has_lgu & (lgus[:, None] == lgus[None, :])
+
+    # Upper triangle (i < j) avoids self-comparisons and symmetric double-counting
+    pair_matrix = np.triu(within_box & same_name & same_lgu, k=1)
+
+    is_duplicate = np.zeros(len(out), dtype=bool)
+    duplicate_of = np.full(len(out), -1, dtype=int)
+
+    for i in range(len(out)):
+        if is_duplicate[i]:
+            continue
+        for j in np.where(pair_matrix[i])[0]:
+            if not is_duplicate[j]:
+                is_duplicate[j] = True
+                duplicate_of[j] = i
+
+    out["dedup_flag"] = is_duplicate
+    out["duplicate_of_idx"] = np.where(is_duplicate, duplicate_of, np.nan)
+
+    audit_df = out[out["dedup_flag"]].copy()
+    kept_df = (
+        out[~out["dedup_flag"]]
+        .drop(columns=["norm_name", "lgu_clean", "dedup_flag", "duplicate_of_idx"])
+        .copy()
+    )
+    return kept_df, audit_df
 
 if __name__ == "__main__":
     # Quick smoke test in VS Code (Ctrl+F5 / Run Python File)
