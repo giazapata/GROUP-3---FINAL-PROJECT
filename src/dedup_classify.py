@@ -4,6 +4,7 @@ import re
 import numpy as np
 import pandas as pd
 
+from pathlib import Path
 
 CATEGORIES_7 = [
     "Pharmacy",
@@ -239,3 +240,48 @@ if __name__ == "__main__":
     out["facility_category"] = classify_facility_category(out)
     out["service_group"] = map_service_group(out["facility_category"])
     print(out[["amenity", "healthcare", "facility_category", "service_group"]])
+
+FAC_CLEAN_COLS = [
+    "osm_id",
+    "name",
+    "lgu",
+    "lon",
+    "lat",
+    "facility_category",
+    "service_group",
+]
+
+
+def run_dedup_classify(
+    step2_path: str | Path = "data/interim/fac_step2.csv",
+    out_path: str | Path = "data/processed/fac_clean.csv",
+    audit_path: str | Path = "data/processed/dedup_audit.csv",
+    threshold_deg: float = 0.0003,
+) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Run spatial deduplication, 7-category classification, and service_group mapping."""
+    step2_file = Path(step2_path)
+    if not step2_file.exists():
+        raise FileNotFoundError(
+            f"Waiting for Member 2 output: {step2_file} not found."
+        )
+
+    df = pd.read_csv(step2_file)
+    kept_df, audit_df = deduplicate_spatial_numpy(df, threshold_deg=threshold_deg)
+
+    kept_df["facility_category"] = classify_facility_category(kept_df)
+    kept_df["service_group"] = map_service_group(kept_df["facility_category"])
+
+    fac_clean = kept_df[FAC_CLEAN_COLS].copy()
+    assert fac_clean["facility_category"].notna().all(), "Null facility_category found"
+    assert fac_clean["service_group"].notna().all(), "Null service_group found"
+    assert fac_clean["lgu"].notna().all(), "Null lgu found in fac_clean"
+
+    out_file = Path(out_path)
+    out_file.parent.mkdir(parents=True, exist_ok=True)
+    fac_clean.to_csv(out_file, index=False)
+
+    audit_file = Path(audit_path)
+    audit_file.parent.mkdir(parents=True, exist_ok=True)
+    audit_df.to_csv(audit_file, index=False)
+
+    return fac_clean, audit_df
