@@ -1,0 +1,726 @@
+osm_id,name,lgu,lon,lat,facility_category,service_group
+25583862,Mercury Drug,Makati,121.0038035,14.5562011,Pharmacy,Pharmacy
+1377246270,,Pasig,121.0787653,14.5735035,Pharmacy,Pharmacy
+9847587553,Springside Pharmacy,Taguig,121.0824238,14.5309722,Pharmacy,Pharmacy
+11934794176,Generika,Makati,121.0452342,14.5645121,Pharmacy,Pharmacy
+9845766687,eHealthPlus,Taguig,121.0794769,14.5431641,Pharmacy,Pharmacy
+9867210872,Crispina Rivera Birthing Home,Taguig,121.0647353,14.5031758,Specialty clinic,Clinic
+2478720259,TGP,Parañaque,120.990819,14.4991524,Pharmacy,Pharmacy
+2478720262,Generika,Parañaque,120.9911283,14.4997576,Pharmacy,Pharmacy
+255066475,Mercury Drug,Quezon City,121.0195292,14.6581438,Pharmacy,Pharmacy
+255063251,Morales Childrens Clinic,Pasig,121.0823562,14.5780048,General clinic,Clinic
+255065517,Mercury Drug;Phở Hòa,Mandaluyong,121.0445019,14.5879978,Pharmacy,Pharmacy
+9794624205,Lachica Dental Clinic,Parañaque,121.0384453,14.5024409,Dental,Clinic
+8490932319,Mapulang Lupa Lying-in Clinic,Valenzuela,121.0006444,14.7022143,Specialty clinic,Clinic
+929097000,Mercury Drug,Pateros,121.0679731,14.5445792,Pharmacy,Pharmacy
+4352138103,,Pasig,121.0864697,14.5914089,Dental,Clinic
+1044981536,Mercury Drug,Manila,120.9842678,14.5825728,Pharmacy,Pharmacy
+7744555986,Mercury Drug,Caloocan,121.0588081,14.7566595,Pharmacy,Pharmacy
+408774937,V. V. Dental Clinic,Quezon City,121.0744152,14.6425707,Dental,Clinic
+429812189,Mercury Drug,Makati,121.0205304,14.5510847,Pharmacy,Pharmacy
+501555348,Mercury Drug,Manila,120.976329,14.6199093,Pharmacy,Pharmacy
+698831305,BOIE Drug,Las Piñas,121.0152164,14.4305577,Pharmacy,Pharmacy
+1415767633,Generika,Las Piñas,120.9759249,14.453489,Pharmacy,Pharmacy
+1728914761,Aesthetic Avenue Medical Clinic,Las Piñas,120.9916161,14.4422175,Hospital,Hospital
+5105890022,Mercury Drug,Muntinlupa,121.0239241,14.4277498,Pharmacy,Pharmacy
+649981565,Mercury Drug,Las Piñas,120.9941399,14.4449152,Pharmacy,Pharmacy
+1645517438,Mercury Drug,Muntinlupa,121.0283246,14.4239396,Pharmacy,Pharmacy
+9290780423,Watsons,Las Piñas,121.0066379,14.4360458,Pharmacy,Pharmacy
+5741199217,Mercury Drug,Muntinlupa,121.0270248,14.4250573,Pharmacy,Pharmacy
+4519922789,1301st Dental Dispensary,Taguig,121.0375236,14.5350917,Dental,Clinic
+2054149917,Mercury Drug,Muntinlupa,121.0464778,14.4072677,Pharmacy,Pharmacy
+3657705024,Mercury Drug,Muntinlupa,121.0449025,14.3939793,Pharmacy,Pharmacy
+3676311578,Cebuana Lhuillier;Murallos,Muntinlupa,121.0473703,14.375415,Dental,Clinic
+10064481593,Watsons,Muntinlupa,121.0266222,14.424685,Pharmacy,Pharmacy
+255064991,Mercury Drug,Makati,121.0135794,14.5527569,Pharmacy,Pharmacy
+2832466479,TGP,Makati,121.013491,14.5518954,Pharmacy,Pharmacy
+4435497555,Mercury Drug,Pasay,120.9915706,14.5373054,Pharmacy,Pharmacy
+2423874144,Bel-Air Dental Care,Makati,121.0252274,14.5623478,Dental,Clinic
+2591307179,TGP,Las Piñas,120.9738071,14.4713557,Pharmacy,Pharmacy
+589927781,Nativity Clinic and Lying-in,Quezon City,121.0519902,14.6244723,General clinic,Clinic
+600621294,T. M. Reyes Pharmacy,Marikina,121.0928435,14.6229157,Pharmacy,Pharmacy
+2293161038,Mercury Drug,Pasig,121.0852066,14.5761199,Pharmacy,Pharmacy
+643218009,"Commcare, Inc.",Parañaque,121.023788,14.501349,Hospital,Hospital
+7039956885,CBZ Medical Clinic,Manila,120.9896783,14.5780848,General clinic,Clinic
+7039956786,Paranaque Social Hygiene Clinic,Parañaque,121.0223799,14.4705892,General clinic,Clinic
+2293161448,Hi-Precision Diagnostics,Pasig,121.085355,14.5764239,Laboratory/diagnostic,Laboratory/diagnostic
+7039834285,,Manila,120.980344,14.579503,Laboratory/diagnostic,Laboratory/diagnostic
+255071645,Mercury Drug,Pasay,120.9924312,14.5529213,Pharmacy,Pharmacy
+402912590,Mercury Drug,Las Piñas,121.0049223,14.4388472,Pharmacy,Pharmacy
+567918089,Mercury Drug,Muntinlupa,121.043374,14.4140393,Pharmacy,Pharmacy
+433812840,Mercury Drug,Makati,121.0200093,14.5602045,Pharmacy,Pharmacy
+696768528,Mercury Drug,Las Piñas,121.0060326,14.4371334,Pharmacy,Pharmacy
+658999010,Mercury Drug,Las Piñas,121.0163003,14.4293456,Pharmacy,Pharmacy
+734827561,Southstar Drug,Las Piñas,120.9790726,14.4504048,Pharmacy,Pharmacy
+793876763,Mercury Drug,Muntinlupa,121.044791,14.4190525,Pharmacy,Pharmacy
+946772470,Mercury Drug,Las Piñas,120.9684831,14.4642399,Pharmacy,Pharmacy
+923706433,Mercury Drug,Parañaque,120.989308,14.5295499,Pharmacy,Pharmacy
+1258241427,TGP,Las Piñas,121.0066178,14.4371223,Pharmacy,Pharmacy
+1272257389,Messiah Pharmacy,Las Piñas,120.9933972,14.4442129,Pharmacy,Pharmacy
+1728914883,Toothcare Dental Clinic,Las Piñas,120.9924502,14.4430795,Dental,Clinic
+1703097477,Generika,Las Piñas,121.0032889,14.4386559,Pharmacy,Pharmacy
+1444152878,Generika,Las Piñas,120.9934491,14.4443377,Pharmacy,Pharmacy
+1645517439,Mercury Drug,Muntinlupa,121.0306829,14.4243194,Pharmacy,Pharmacy
+1728914855,Pamintuan Dental Clinic,Las Piñas,120.9912014,14.4412537,Dental,Clinic
+1788496421,Castillo Ortho-Dental Clinic,Las Piñas,120.9744087,14.4542329,Dental,Clinic
+1850871343,Botica ng Bayan,Las Piñas,120.9847598,14.447785,Pharmacy,Pharmacy
+2478720264,Mercury Drug,Parañaque,120.9912281,14.5000407,Pharmacy,Pharmacy
+2809945844,TGP,Parañaque,120.9960918,14.5168725,Pharmacy,Pharmacy
+670274470,Wambango Dental Clinic,Marikina,121.1023207,14.6231447,Dental,Clinic
+4278672047,TGP,Las Piñas,120.9907868,14.4375124,Pharmacy,Pharmacy
+3967409271,Mercury Drug,Valenzuela,120.9696953,14.6921469,Pharmacy,Pharmacy
+7140653109,National Center for Mental Health,Mandaluyong,121.0430371,14.5807379,Specialty clinic,Clinic
+12747593993,Dr. A. G. Salazar Dental Clinic,Mandaluyong,121.048629,14.5734282,Dental,Clinic
+1293342164,Mercury Drug,Manila,121.0119179,14.5811241,Pharmacy,Pharmacy
+1688080397,Mercury Drug,Quezon City,121.0782004,14.6074172,Pharmacy,Pharmacy
+7566025016,Canadian Drug House,Manila,120.9757893,14.6017675,Pharmacy,Pharmacy
+7123874885,,Manila,120.9884633,14.5763547,Laboratory/diagnostic,Laboratory/diagnostic
+9277091026,Nutrialternatives,Manila,120.9906939,14.5712001,Specialty clinic,Clinic
+6466260986,Makati Medical Center,Makati,121.0148949,14.5593165,Specialty clinic,Clinic
+11171949584,Techniks That Work Therapy Center,Makati,121.0049576,14.5616323,Specialty clinic,Clinic
+3077038032,South Star Drug,Manila,121.0121886,14.5806643,Pharmacy,Pharmacy
+11172984549,Therabuddies Child Development Center,Valenzuela,120.9277273,14.7274395,Specialty clinic,Clinic
+6899194595,Santa. Rosa De Lima Medical Clinic,Pasig,121.0926621,14.6103855,General clinic,Clinic
+10101207184,Velasco Dental Clinic,Marikina,121.0994518,14.6272183,Dental,Clinic
+1038225372,Seamary's Pharmacy,Manila,120.9776207,14.5879899,Pharmacy,Pharmacy
+1277182573,Generika,Parañaque,121.0326877,14.4584065,Pharmacy,Pharmacy
+1278908812,TGP,Manila,120.9834002,14.5979747,Pharmacy,Pharmacy
+10274504207,Fresenius Medical Care,Makati,121.0191639,14.5404259,Specialty clinic,Clinic
+1360075652,Mercury Drug,Marikina,121.1164984,14.6501976,Pharmacy,Pharmacy
+1500906875,Botica ng Bayan,Makati,121.0246369,14.5608438,Pharmacy,Pharmacy
+2153569636,Philippine National Red Cross Muntinlupa Chapter,Muntinlupa,121.0266751,14.428209,Laboratory/diagnostic,Laboratory/diagnostic
+10598220829,Shireen,Taguig,121.0509004,14.5008173,Pharmacy,Pharmacy
+1590273133,RITM Satellite Clinic,Manila,120.9910052,14.5733749,General clinic,Clinic
+1647975536,"Mary, Queen of Hearts Medical Clinic",Quezon City,121.056798,14.7391284,General clinic,Clinic
+255060764,Mercury Drug,Makati,121.0148561,14.560069,Pharmacy,Pharmacy
+1884931973,TGP,Quezon City,121.0373775,14.6104863,Pharmacy,Pharmacy
+6011953702,Ambulatory CPU Lingap Bata – UST Medical Social Service Dapartment,Manila,120.990071,14.6115031,Hospital,Hospital
+1993739422,TGP,Taguig,121.067841,14.5373223,Pharmacy,Pharmacy
+9756759749,Well-family Midwife Clinic,Caloocan,121.0707542,14.7588338,Specialty clinic,Clinic
+2043677028,,Pasig,121.0670667,14.5740654,Dental,Clinic
+2599803767,Mercury Drug,Las Piñas,121.002593,14.4286075,Pharmacy,Pharmacy
+1966230657,Mercury Drug,Pasig,121.0815314,14.5585132,Pharmacy,Pharmacy
+7039898989,Pasig City Social Hygiene Clinic,Pasig,121.0818538,14.5584275,General clinic,Clinic
+2166585767,TGP,Muntinlupa,121.0468132,14.4194222,Pharmacy,Pharmacy
+2402048526,Mercury Drug,Makati,121.0243753,14.552645,Pharmacy,Pharmacy
+2478702457,Santo Niño de Rosales Medical Clinic,Parañaque,120.9932762,14.5035915,General clinic,Clinic
+1326595188,TGP,Quezon City,121.0790922,14.606799,Pharmacy,Pharmacy
+1599655221,Rapa' Generics Pharmacy,Las Piñas,120.9691266,14.4635128,Pharmacy,Pharmacy
+9896556056,Intercon Diagnostic Laboratory Inc.,Manila,120.9732945,14.6005732,Laboratory/diagnostic,Laboratory/diagnostic
+663935928,TGP,Parañaque,121.0206815,14.4667563,Pharmacy,Pharmacy
+2575086721,Medicard,Quezon City,121.0396629,14.6418454,General clinic,Clinic
+2657837860,RAdG Dental Clinic,Marikina,121.0941698,14.636929,Dental,Clinic
+1038225278,Mariner's Dental Clinic,Manila,120.9775861,14.588025,Dental,Clinic
+3593959664,Diaz Dental Clinic,Marikina,121.094192,14.6414291,Dental,Clinic
+3610368992,TGP,Makati,121.0257576,14.5696931,Pharmacy,Pharmacy
+3638341014,Solar Super Drug,Quezon City,121.0015205,14.6352019,Pharmacy,Pharmacy
+4406639303,Supercare Medical Services,Manila,120.9823757,14.5796817,General clinic,Clinic
+4420027695,Watsons,Marikina,121.0844445,14.62613,Pharmacy,Pharmacy
+4640167489,Refinity Dermatology And Laser Clinic,Pasig,121.0591387,14.5734072,Specialty clinic,Clinic
+3909460063,St. Stamford Clinic,Makati,121.0219892,14.5559243,General clinic,Clinic
+7973281846,TGP,Quezon City,121.0794666,14.6716462,Pharmacy,Pharmacy
+644455174,Supreme Pharmacy,Parañaque,121.0240915,14.5013537,Pharmacy,Pharmacy
+7597467285,St. Luke's Medical Center Global City,Taguig,121.0482529,14.554675,Specialty clinic,Clinic
+5720515683,GSRL Pharmacy,Valenzuela,120.9566691,14.7178155,Pharmacy,Pharmacy
+5720515697,Aquinas Pharmacy,Valenzuela,120.9566749,14.7176204,Pharmacy,Pharmacy
+11870771380,"Diagnostic Intensive & Precise Medical & Laboratory Center, Inc.",Caloocan,120.9887474,14.6500818,Laboratory/diagnostic,Laboratory/diagnostic
+6147868785,Frents Kampong,Quezon City,121.0580124,14.7385216,Dental,Clinic
+1137631245,Botika ng Bayan,Quezon City,121.0168239,14.6196358,Pharmacy,Pharmacy
+6428701630,S. V. Eugenio Paanakan,Taguig,121.0395788,14.5138102,Specialty clinic,Clinic
+6428701636,Jem's Lying In,Taguig,121.0403198,14.5140439,Specialty clinic,Clinic
+6428701637,Touch of Pearl Dental Clinic,Taguig,121.0404821,14.5139997,Dental,Clinic
+6534520555,"Ther@health Multitherapy Center, inc.",Mandaluyong,121.0362791,14.578532,Specialty clinic,Clinic
+1435156694,Watsons,Mandaluyong,121.0570454,14.584892,Pharmacy,Pharmacy
+928048484,Mercury Drug,Makati,121.0120122,14.5401993,Pharmacy,Pharmacy
+1271287498,Mercury Drug,Makati,121.034905,14.5471121,Pharmacy,Pharmacy
+10226844546,JASS,Manila,120.9754667,14.6374142,Pharmacy,Pharmacy
+1881979463,TGP,Las Piñas,120.9942054,14.4315473,Pharmacy,Pharmacy
+1300420245,Mercury Drug,Makati,121.0057495,14.558403,Pharmacy,Pharmacy
+3716052457,Watsons,Las Piñas,120.9786503,14.4499465,Pharmacy,Pharmacy
+2478949463,Majito Emergency Clinic,Las Piñas,120.9812714,14.4415547,General clinic,Clinic
+1599655225,Y Generics Pharma,Las Piñas,120.9841633,14.4455824,Pharmacy,Pharmacy
+1754910608,Accuhealth Diagnostics,Las Piñas,120.978893,14.4491468,General clinic,Clinic
+6944608584,Mercury Drug,Pasig,121.0618557,14.5845913,Pharmacy,Pharmacy
+7039933087,Calpe Medical Services and Supplies,Manila,120.98192,14.5757476,General clinic,Clinic
+7086462286,Taguig Social Hygiene Clinic,Taguig,121.0690449,14.5283498,General clinic,Clinic
+7303980773,Mandaluyong Social Hygiene Clinic,Mandaluyong,121.0272896,14.580147,General clinic,Clinic
+10598260397,Villacarlos Optical Clinic,Taguig,121.0498068,14.5004622,Specialty clinic,Clinic
+5348516853,Pamplona I Health Center,Las Piñas,120.9700057,14.4584588,General clinic,Clinic
+1337916196,Mercury Drug,Makati,121.0264565,14.5504883,Pharmacy,Pharmacy
+11171934207,Communicare Therapy Center,Parañaque,121.0213861,14.4457169,Specialty clinic,Clinic
+2597472154,Mercury Drug,Makati,121.0189482,14.5565426,Pharmacy,Pharmacy
+11805117968,Abalos Dental Clinic,Pasig,121.0617427,14.5885132,Dental,Clinic
+8589213122,Watsons,Quezon City,121.019989,14.6795476,Pharmacy,Pharmacy
+3306913182,Watsons,Makati,121.0219305,14.5636718,Pharmacy,Pharmacy
+11232934163,Watsons,Pasig,121.0609099,14.5895548,Pharmacy,Pharmacy
+6351454287,"Prosperity Medical Clinic and Laboratory, Inc.",Manila,120.9908191,14.5725609,General clinic,Clinic
+10208978284,The Generics Pharmacy,Valenzuela,120.9840135,14.7113527,Pharmacy,Pharmacy
+11171812111,"Little Big Steps Pediatric Therapy Clinic, Inc.",Parañaque,121.0309133,14.4832138,Specialty clinic,Clinic
+7829904296,Eimi Pharmacy,Manila,120.9885465,14.5695982,Pharmacy,Pharmacy
+1590273001,Farmacia ni Dok,Manila,120.9901282,14.574393,Pharmacy,Pharmacy
+1590273145,TGP,Manila,120.9897508,14.5766451,Pharmacy,Pharmacy
+7328647585,Mercury Drug,Marikina,121.1150011,14.6486519,Pharmacy,Pharmacy
+2478720257,Leomarsan Drug Store,Parañaque,120.9911514,14.4994787,Pharmacy,Pharmacy
+7810088085,"MLAC Institute for Psychosocial Services, Inc.",Pasig,121.0682997,14.5668862,Specialty clinic,Clinic
+7809710985,In Touch Community Services,Makati,121.0349662,14.5484764,Specialty clinic,Clinic
+7809744287,Makati Anti-Drug Abuse Council,Makati,121.0274596,14.5697108,Specialty clinic,Clinic
+7809714786,Center for Family Ministries Satellite Counseling Site,Makati,121.0149315,14.5504698,Specialty clinic,Clinic
+7809744387,"New Beginnings Foundation, Inc.",Makati,121.0162947,14.5557614,Specialty clinic,Clinic
+603660999,John F. Cotton Corporate Wellness Center,Pasig,121.0647938,14.5900136,General clinic,Clinic
+11171935299,Progress Child Development Center,Parañaque,120.9965274,14.5242201,Specialty clinic,Clinic
+10580879939,South Triumph Healthcare Services Co.,Taguig,121.0528557,14.5048796,Laboratory/diagnostic,Laboratory/diagnostic
+4615781905,Daughters of Faith Lying In,Quezon City,121.0540982,14.6816416,Specialty clinic,Clinic
+10682198565,Agnes Dental Clinic,Caloocan,121.0336869,14.780975,Dental,Clinic
+10722734705,Jongco TMU - Ortho Dental,Las Piñas,120.9898371,14.4307187,Dental,Clinic
+10722734706,Flores Derm Clinic,Las Piñas,120.9898436,14.4307391,Specialty clinic,Clinic
+10660441320,Play Plus Therapy Center,San Juan,121.0378937,14.598933,Specialty clinic,Clinic
+2780761217,Southstar Drug,Mandaluyong,121.0445587,14.5824106,Pharmacy,Pharmacy
+827174424,Southstar Drug,Mandaluyong,121.046136,14.5793623,Pharmacy,Pharmacy
+6561121197,1 Prime Dental Centre,Mandaluyong,121.0500739,14.5777997,Dental,Clinic
+7155382085,JED Diagnostic Clinic,Manila,120.9823499,14.5891728,Specialty clinic,Clinic
+949366091,La Materna,Marikina,121.0898787,14.6360123,General clinic,Clinic
+5553461796,Dr. Amy J. Puno - Samulde Dental Clinic,Pasay,120.9928716,14.5503423,Dental,Clinic
+3638341015,Orthodental Clinic,Quezon City,121.0016067,14.6339367,Dental,Clinic
+1439128640,Mercury Drug,Mandaluyong,121.0549053,14.5825049,Pharmacy,Pharmacy
+11233758281,Center for Advanced Aesthetics,Quezon City,121.0543759,14.6453897,Specialty clinic,Clinic
+11167489954,Pean Integrated School of Paranaque,Parañaque,121.0138392,14.5008669,Specialty clinic,Clinic
+11171856697,Build for Fun Learning and Development Center,Las Piñas,120.9835348,14.4373167,Specialty clinic,Clinic
+11248508043,Borough Medical Clinics,Pasay,120.9813649,14.536568,General clinic,Clinic
+11248508047,The Medical City Clinic,Pasay,120.9814249,14.536567,General clinic,Clinic
+11248508042,Dental World Manila,Pasay,120.9813826,14.5364135,Dental,Clinic
+11248508044,Borough Lasik Center,Pasay,120.981399,14.5365674,Specialty clinic,Clinic
+11548142899,The Medical City Clinic,Makati,121.0182246,14.5419615,General clinic,Clinic
+1293376100,Mercury Drug,Manila,120.9921346,14.5779264,Pharmacy,Pharmacy
+944867878,DermaClinic,Manila,121.0018538,14.6033182,General clinic,Clinic
+357733228,Mercury Drug,Mandaluyong,121.0331948,14.5765544,Pharmacy,Pharmacy
+2478699595,Don Galo Pharmacy,Parañaque,120.993677,14.504261,Pharmacy,Pharmacy
+7140656741,Partners in Child Development and Progress Inc.,Pasig,121.0607106,14.5720946,Specialty clinic,Clinic
+12027514593,TGP,Marikina,121.1135153,14.6592786,Pharmacy,Pharmacy
+1110182230,South Star Drug,Makati,121.0177166,14.5568603,Pharmacy,Pharmacy
+5963272805,H.B. Calleja Center for Cardiovascular Technology,Mandaluyong,121.0331674,14.5914573,Laboratory/diagnostic,Laboratory/diagnostic
+1152261697,Vicky Belo Medical Group,Quezon City,121.0352671,14.6358034,General clinic,Clinic
+255062900,Mercury Drug,Quezon City,121.0096947,14.6185863,Pharmacy,Pharmacy
+12832943731,Babybond Ultrasound,Pasay,120.9812753,14.5364914,General clinic,Clinic
+12832943715,Communicare Therapy Center,Pasay,120.981272,14.5366277,Specialty clinic,Clinic
+12832943716,Urestore Physical Therapy & Rehabilitation Clinic,Pasay,120.9812713,14.5366018,Specialty clinic,Clinic
+12832943717,Oasis Dental Care,Pasay,120.9814054,14.5364132,Dental,Clinic
+12300577681,CareView Cancer Center BGC,Taguig,121.0441071,14.5549341,Laboratory/diagnostic,Laboratory/diagnostic
+419725035,Mercury Drug,Makati,121.0241749,14.5587634,Pharmacy,Pharmacy
+10722706593,Smile Empress,Las Piñas,120.9895912,14.4308936,Dental,Clinic
+12941802990,Luxecare,Mandaluyong,121.0523492,14.5825863,General clinic,Clinic
+2022008967,Super Mom Pharmacy,Las Piñas,120.9691313,14.4637847,Pharmacy,Pharmacy
+4595834890,Mercury Drug,Manila,120.9929801,14.603537,Pharmacy,Pharmacy
+11171838562,Kidspeak Therapy Center,Las Piñas,120.9848839,14.4522752,General clinic,Clinic
+2511370973,TGP,Las Piñas,121.0007421,14.4386207,Pharmacy,Pharmacy
+255070545,Yanchos Drugstore,Quezon City,121.0264988,14.6425311,Pharmacy,Pharmacy
+7140661313,Drug Abuse Research (DARE) ILAW - Quezon City,Quezon City,121.0520464,14.6412229,Specialty clinic,Clinic
+12772608625,Metrocheers Dental Clinic,Parañaque,121.0371887,14.4827071,Dental,Clinic
+2522875392,TGP,Pasig,121.061627,14.5737095,Pharmacy,Pharmacy
+6501420025,Mercury Drug,Pasig,121.061671,14.5737501,Pharmacy,Pharmacy
+1268095743,Nordic Medical Clinic Manila,Manila,120.9847717,14.5685771,General clinic,Clinic
+2876175059,TGP,Manila,121.0042516,14.5720224,Pharmacy,Pharmacy
+1474193689,Farmacia Sicaba,Manila,121.0171065,14.5841604,Pharmacy,Pharmacy
+3077651790,Save U More Drug,Manila,121.0154477,14.5834485,Pharmacy,Pharmacy
+1315869712,Alabang Medical Clinic,Las Piñas,121.0147233,14.4307216,General clinic,Clinic
+5323225505,Philippine Kidney Dialysis Foundation,Quezon City,121.0333245,14.6320895,General clinic,Clinic
+2750034532,Save More Drugstore,Caloocan,121.0449322,14.7749824,Pharmacy,Pharmacy
+7039937885,,Quezon City,121.0500348,14.6373023,Laboratory/diagnostic,Laboratory/diagnostic
+2547334360,Tres Pemanah,Quezon City,121.0747078,14.64992,General clinic,Clinic
+11608235121,,Manila,120.9873133,14.578774,Dental,Clinic
+11608235124,Unlab Medical Clinic,Manila,120.9873576,14.5788701,General clinic,Clinic
+2005886807,Mercury Drug,Manila,121.0129351,14.600935,Pharmacy,Pharmacy
+2005886819,Mercury Drug,Manila,121.0126417,14.6017927,Pharmacy,Pharmacy
+593999445,Mercury Drug,Quezon City,121.030251,14.6548252,Pharmacy,Pharmacy
+1750310911,Barangay Bel-Air Health Office,Makati,121.0231265,14.5604391,General clinic,Clinic
+10127491575,IOM Manila Health Centre,Makati,121.026363,14.5608686,General clinic,Clinic
+3267463740,Mercury Drug,Makati,121.0253139,14.5486862,Pharmacy,Pharmacy
+1289226069,Generika,Las Piñas,120.9797439,14.4509197,Pharmacy,Pharmacy
+1965667296,Paris Pharmacy,Pasig,121.0802338,14.5648566,Pharmacy,Pharmacy
+6448950032,,Taguig,121.0610991,14.5133962,Dental,Clinic
+6899531286,Cost You Less Pharmacy,Taguig,121.0607203,14.5131315,Pharmacy,Pharmacy
+11978824223,Calimag Pharmacy,Taguig,121.0607193,14.5131487,Pharmacy,Pharmacy
+6425879549,Generika,Taguig,121.0608922,14.5138396,Pharmacy,Pharmacy
+11169595654,Sandbox Clinic,Taguig,121.0507703,14.5499118,Specialty clinic,Clinic
+2381951714,Generika,Marikina,121.1127469,14.6600639,Pharmacy,Pharmacy
+3597024383,Generika,Quezon City,121.0071208,14.6130553,Pharmacy,Pharmacy
+962802327,TGP,Quezon City,120.9988561,14.6233954,Pharmacy,Pharmacy
+2478699596,Francisco Family Clinic,Parañaque,120.9934504,14.5035427,Specialty clinic,Clinic
+11171985875,Bless Learning Resources,Quezon City,121.0031244,14.6409812,Specialty clinic,Clinic
+1059290448,Mercury Drug,Quezon City,121.0804244,14.7043981,Pharmacy,Pharmacy
+3593959629,Dr. J.F. Cadiz Healthy Clinic,Marikina,121.0942803,14.6405753,General clinic,Clinic
+5720515674,Generika,Valenzuela,120.9568368,14.7180381,Pharmacy,Pharmacy
+6504240241,Briguela Generics Pharmacy,Valenzuela,120.9563051,14.7174427,Pharmacy,Pharmacy
+6425879536,Salinio,Taguig,121.0581416,14.5173591,Pharmacy,Pharmacy
+7568410673,Watsons,Manila,120.9818755,14.6054889,Pharmacy,Pharmacy
+1051999952,Southstar Drug,Pasig,121.0760561,14.5663864,Pharmacy,Pharmacy
+8923094174,Acu Care Center,San Juan,121.052889,14.6046087,Specialty clinic,Clinic
+1137631260,Wilson Pharmacy,Quezon City,121.0167166,14.6192779,Pharmacy,Pharmacy
+1319882693,TGP,Pasig,121.0749474,14.5514818,Pharmacy,Pharmacy
+1983704725,BDM Diagnostic Center,Pasig,121.0707468,14.5663336,Laboratory/diagnostic,Laboratory/diagnostic
+6166580754,Prezmar Pharmacy,Taguig,121.076771,14.524587,Pharmacy,Pharmacy
+7091739288,Centerport Medical Services Inc.,Manila,120.9787381,14.579475,General clinic,Clinic
+6420196418,Palina Medical Clinic,Taguig,121.0737559,14.522833,General clinic,Clinic
+7072149585,Philippine General Hospital,Manila,120.9858757,14.5781315,Specialty clinic,Clinic
+1058992622,Rich-B Pharmacy,Manila,120.9855181,14.5821875,Pharmacy,Pharmacy
+974331527,QLCR Clinic,Marikina,121.1072952,14.6508843,General clinic,Clinic
+6366495420,,Taguig,121.0543207,14.4947111,General clinic,Clinic
+6380993952,Payong Angeles Lying Inn,Taguig,121.0598655,14.4968196,Specialty clinic,Clinic
+7140711185,Divine Mercy The Home That Cares Inc. - Plainview,Mandaluyong,121.0324126,14.575441,Specialty clinic,Clinic
+404110939,Mercury Drug,Muntinlupa,121.030061,14.4227116,Pharmacy,Pharmacy
+6366495439,Generika,Taguig,121.0511067,14.494005,Pharmacy,Pharmacy
+748188289,Mercury Drug,Marikina,121.1135963,14.6595504,Pharmacy,Pharmacy
+1311929361,Botica Salvacion,Las Piñas,120.9944892,14.4567259,Pharmacy,Pharmacy
+10269023738,Ob-gyne & Ultrasound Clinic,Taguig,121.053757,14.5054314,General clinic,Clinic
+1646705743,Dovecare,Mandaluyong,121.027855,14.5750844,Pharmacy,Pharmacy
+8345877665,Clinic 1276,Taguig,121.0486253,14.5553381,General clinic,Clinic
+653090446,Mercury Drug,Parañaque,121.0008304,14.4746716,Pharmacy,Pharmacy
+10277056219,Morimata Dental Clinic,Parañaque,121.0301502,14.4849525,Dental,Clinic
+929793107,Health Connection,Pasig,121.1043557,14.6069641,General clinic,Clinic
+1590273071,Skill Builders Therapy Services Corp.,Manila,120.9907115,14.5738475,Specialty clinic,Clinic
+10647910555,Watsons,Marikina,121.1155913,14.6513459,Pharmacy,Pharmacy
+10617347333,Doña Marta Lying-in Clinic,Pasay,121.0018227,14.536148,Specialty clinic,Clinic
+7977244185,Remar Rehabilitation Center Inc.,Caloocan,121.076398,14.754408,Specialty clinic,Clinic
+9952551809,Maysan Health Station,Valenzuela,120.9798476,14.698369,Specialty clinic,Clinic
+4976188768,TGP,Quezon City,121.035181,14.6278132,Pharmacy,Pharmacy
+5468422021,The Medical City,Quezon City,121.034417,14.6348799,General clinic,Clinic
+3638341022,CAH Medical Clinic,Quezon City,121.0016973,14.6334038,General clinic,Clinic
+3638341021,Farmacia ni Dok,Quezon City,121.0017079,14.6333387,Pharmacy,Pharmacy
+5514325010,Hi-Precision Diagnostics,Quezon City,121.0029756,14.6385025,Laboratory/diagnostic,Laboratory/diagnostic
+6466260685,East Avenue Medical Center,Quezon City,121.0479335,14.6419049,Specialty clinic,Clinic
+6612896421,Generika,Quezon City,121.0850502,14.6864165,Pharmacy,Pharmacy
+600643347,St. Isabel Polyclinic and Laboratory,Marikina,121.0942779,14.6355093,General clinic,Clinic
+5869716085,Integrative Medicine for Alternative Healthcare Systems,Quezon City,121.0485298,14.6389114,General clinic,Clinic
+8345260775,P. Bernardo Health Center,Quezon City,121.0466538,14.6279988,General clinic,Clinic
+1157622554,Westmed Diagnostic Clinic,Quezon City,121.0293825,14.653576,General clinic,Clinic
+7310810132,Valiant Care Diagnostic Laboratory,Quezon City,121.0807586,14.6793679,Laboratory/diagnostic,Laboratory/diagnostic
+11172030791,Dev Hub Child Intervention Center,Taguig,121.0522248,14.5477135,Specialty clinic,Clinic
+5864731685,Psychpros,San Juan,121.0523814,14.6045,Specialty clinic,Clinic
+8589194764,Vitrotech Diagnostic Center,Quezon City,121.0198639,14.6737488,Laboratory/diagnostic,Laboratory/diagnostic
+10593670966,DDR Pharmacy,Taguig,121.0547561,14.5216353,Pharmacy,Pharmacy
+8359029609,Caireen Jao Dental Care,Quezon City,121.0333984,14.6721483,Dental,Clinic
+255064315,Sacred Angel,Quezon City,121.0686784,14.7353252,General clinic,Clinic
+7975906785,Grace Halfway Home Inc.,Quezon City,121.0710793,14.7031063,Specialty clinic,Clinic
+11143976557,A.I. Abilities and Intelligences Therapy Center,Quezon City,121.0629761,14.7091833,Specialty clinic,Clinic
+10096700298,DGT One Dental Center,Quezon City,121.0749292,14.7049123,Dental,Clinic
+4430464489,"Windsor International Maritime Clinic, Inc.",Manila,120.9739471,14.5904904,General clinic,Clinic
+4177404041,St. John of God,Manila,120.9879385,14.5989587,General clinic,Clinic
+7039898986,St. Cecilia Polyclinic,Manila,120.9804781,14.5790697,General clinic,Clinic
+9560533212,Watsons,Manila,120.9841431,14.5695279,Pharmacy,Pharmacy
+4364952295,PsychConsult Inc.,Quezon City,121.0534874,14.6158865,Specialty clinic,Clinic
+7140716383,EMMAUS Center for Psycho-Spiritual Formation,Quezon City,121.0801064,14.6361799,Specialty clinic,Clinic
+10137299998,Mercury Drug,Mandaluyong,121.0332213,14.5913227,Pharmacy,Pharmacy
+1302138971,K2 Pharmacy,Manila,120.9628481,14.6340222,Pharmacy,Pharmacy
+7321460885,TGP,Valenzuela,120.9914312,14.7074686,Pharmacy,Pharmacy
+5902149219,South Star Drug,Manila,120.9669158,14.6080124,Pharmacy,Pharmacy
+658825129,Mercury Drug,Manila,120.9709347,14.622933,Pharmacy,Pharmacy
+10052880949,Romero Dental Center,Quezon City,121.0322427,14.696426,Dental,Clinic
+1350400070,Mercury Drug,Manila,121.0171049,14.6037351,Pharmacy,Pharmacy
+3601536664,FJO - TMJ Esthetics Dental Clinic,Manila,120.9880908,14.603698,Dental,Clinic
+255051892,Sgm Drugstore,Quezon City,121.0222188,14.6445715,Pharmacy,Pharmacy
+255063024,J. P. Sioson General Hospital And Colleges,Quezon City,121.0250945,14.6599034,Hospital,Hospital
+4089307761,Watsons,Manila,120.9922069,14.567382,Pharmacy,Pharmacy
+425502301,Mercury Drug,Makati,121.0199127,14.5564228,Pharmacy,Pharmacy
+1627781284,The Zen Insitute Medical Spa,Quezon City,121.0361417,14.6339559,General clinic,Clinic
+5045391444,Skin Optima,Quezon City,121.0385015,14.6334341,General clinic,Clinic
+255050237,Mercury Drug,Quezon City,121.0498626,14.6211192,Pharmacy,Pharmacy
+255065755,Mercury Drug,Manila,120.989051,14.61399,Pharmacy,Pharmacy
+1423129483,Mercury Drug,Manila,120.9900257,14.6128507,Pharmacy,Pharmacy
+255059925,Our Lady of Mercy Hospital,Quezon City,121.0397952,14.721521,Hospital,Hospital
+11171965931,Diversabilities Therapy Center,Quezon City,121.0342178,14.6349741,Specialty clinic,Clinic
+7140652555,UST Graduate School Psychotrauma Clinic,Manila,120.9871038,14.610202,Specialty clinic,Clinic
+3600640402,CNK,Manila,120.9902769,14.6032259,Pharmacy,Pharmacy
+1524998511,The Generics Pharmacy,Las Piñas,120.9836493,14.4484242,Pharmacy,Pharmacy
+2433697575,Asian Dental Supply,Manila,120.9810877,14.603537,Dental,Clinic
+5359009500,Ventura Dental Clinic,Muntinlupa,121.0467216,14.4071897,Dental,Clinic
+7304023924,Muntinlupa Social Hygiene Clinic,Muntinlupa,121.044746,14.3959426,General clinic,Clinic
+7055193526,CaraDERMe,Makati,121.0259354,14.5629382,General clinic,Clinic
+3159878103,Mercury Drug,Las Piñas,121.0116967,14.3764294,Pharmacy,Pharmacy
+7123860186,Agoncillo Medical Clinic,Manila,120.9912946,14.5753298,General clinic,Clinic
+6525653878,TGP,Manila,120.9991573,14.6002893,Pharmacy,Pharmacy
+11169595958,Creative Minds Learning and Therapy Center,Parañaque,121.0094189,14.4688308,Specialty clinic,Clinic
+11166824763,Enfuego Christian Academy (Excel Center),Parañaque,121.0158699,14.455112,Specialty clinic,Clinic
+3149117129,Watsons,Makati,121.0195769,14.5575267,Pharmacy,Pharmacy
+11171989504,Learning Train Center,Quezon City,121.0784782,14.6081331,Specialty clinic,Clinic
+4553695593,Healthway Office,Makati,121.0177319,14.5562878,General clinic,Clinic
+8613867533,Central Bicutan Super Health Center,Taguig,121.0509856,14.4936846,General clinic,Clinic
+6364087172,Quality Care Dental Optical Clinic,Taguig,121.0503701,14.4966629,Dental,Clinic
+2965918169,Ojales Dental Clinic,Mandaluyong,121.0326194,14.5692439,Dental,Clinic
+1337361512,Mercury Drug Store,Pasig,121.0855238,14.5904762,Pharmacy,Pharmacy
+403674540,Mercury Drug,Parañaque,121.0076296,14.4564168,Pharmacy,Pharmacy
+7140670685,Divine Mercy The Home That Cares Inc. - New Zaniga,Mandaluyong,121.0281613,14.5836548,Specialty clinic,Clinic
+3077651789,Patient's Choice Medical and Industrial Laboratory,Manila,121.0174847,14.5846144,Laboratory/diagnostic,Laboratory/diagnostic
+7155360285,DOH Treatment and Rehabilitation Center Bicutan,Taguig,121.0577798,14.4861321,Specialty clinic,Clinic
+7039847486,Manila Public Health Laboratory,Manila,120.9813989,14.6130517,Laboratory/diagnostic,Laboratory/diagnostic
+255051235,UST Hospital Clinical Division,Manila,120.9898193,14.6122477,Hospital,Hospital
+7140642923,University of the East Ramon Magsaysay (UERM) Memorial Medical Center College of Medicine,Quezon City,121.0207176,14.606641,Specialty clinic,Clinic
+6466260985,St. Luke's Medical Center Quezon City,Quezon City,121.0231956,14.6230026,Specialty clinic,Clinic
+3076893653,Farmacia Ortega,Manila,121.0137258,14.5809965,Pharmacy,Pharmacy
+255070486,Acebedo General Hospital,Valenzuela,121.0051496,14.7188033,Hospital,Hospital
+11546812443,New World Diagnostics,Manila,120.9870525,14.5786793,General clinic,Clinic
+12343293756,TGP,Caloocan,120.9700358,14.6510353,Pharmacy,Pharmacy
+11747053349,Estallo Pharmacy,Manila,120.9833007,14.6289451,Pharmacy,Pharmacy
+11171990858,Learning Camp Therapy Center,Quezon City,121.0092558,14.6212244,Specialty clinic,Clinic
+11171995821,"Alternative Learning Resource School-Philippines (ALRES-PHILS), Inc.",Quezon City,121.0073407,14.621092,Specialty clinic,Clinic
+8757739459,Tajonera Dental Center,San Juan,121.0419132,14.6046211,Dental,Clinic
+11166785744,Collaborative Learning Lab(COLLAB),San Juan,121.0452586,14.6023935,Specialty clinic,Clinic
+4223957616,Mercury Drug,Quezon City,121.0031731,14.6385388,Pharmacy,Pharmacy
+7123670686,San Juan City Social Hygiene Clinic,San Juan,121.0249169,14.5983756,General clinic,Clinic
+255064219,Roads and Bridges to Recovery,Pasig,121.08403,14.58231,Specialty clinic,Clinic
+255069045,Calle-piramide Medical Clinic,Pasig,121.0844031,14.5817269,General clinic,Clinic
+8625913597,Zia Dental Clinic,Quezon City,121.0318469,14.6886224,Dental,Clinic
+10110842728,100 Generic Pharmacy,Quezon City,121.0383417,14.7202353,Pharmacy,Pharmacy
+4217163490,Mercury Drug,San Juan,121.0502307,14.6021755,Pharmacy,Pharmacy
+7155274086,University Physicians Medical Center,Manila,120.98591,14.5778123,Specialty clinic,Clinic
+5742929161,Mercury Drug,Valenzuela,120.9577026,14.718841,Pharmacy,Pharmacy
+5764569845,Lifeway Dental Clinic,Manila,120.9891835,14.5683638,Dental,Clinic
+1169222379,Mercury Drug,Taguig,121.056387,14.5491736,Pharmacy,Pharmacy
+454060826,Mercury Drug,Taguig,121.0556388,14.55083,Pharmacy,Pharmacy
+1275867032,Mercury Drug,Parañaque,121.0430478,14.4542161,Pharmacy,Pharmacy
+2327826253,TGP,Parañaque,121.0427835,14.4543805,Pharmacy,Pharmacy
+4270754592,Mercury Drug,Manila,120.9799326,14.5999459,Pharmacy,Pharmacy
+7328546988,East Ob-Gyne Center,Quezon City,121.0592006,14.6339028,General clinic,Clinic
+949366094,Pas Lying-in,Marikina,121.0905394,14.6360921,General clinic,Clinic
+1377329390,St. Luke's Medical Center Extension Clinic,Manila,120.9818473,14.5791471,General clinic,Clinic
+949366060,Mervis Drug,Marikina,121.0859357,14.6341146,Pharmacy,Pharmacy
+6366495429,Teresita Angeles Orallo Lying In Clinic,Taguig,121.0568417,14.4944903,Specialty clinic,Clinic
+3638249926,King Dental Office,Quezon City,121.0006355,14.6398812,Dental,Clinic
+1915894692,Mercury Drug,Pasay,120.9941196,14.5463111,Pharmacy,Pharmacy
+7039932585,Pasay City Social Hygiene Clinic,Pasay,120.9953871,14.5438684,General clinic,Clinic
+340863688,South Star Drug,Quezon City,121.0708307,14.6117937,Pharmacy,Pharmacy
+7140649110,Paranaque Anti Drug Abuse Council Holding,Parañaque,121.0224333,14.4707627,Specialty clinic,Clinic
+5045614536,Mother Teresa Parish Clinic,Muntinlupa,121.0421189,14.4347945,General clinic,Clinic
+11901430491,TGP,Muntinlupa,121.0436645,14.4342737,Pharmacy,Pharmacy
+926345187,South Star Drug,Pasay,121.0060101,14.5431213,Pharmacy,Pharmacy
+11171898785,Play Explorers Therapy Center,Makati,121.0149193,14.5428335,Specialty clinic,Clinic
+11166792386,"The Able Center, Inc.",Makati,121.0083725,14.5660474,Specialty clinic,Clinic
+9840135286,Smile Republic,Pateros,121.067107,14.5429523,Dental,Clinic
+9840135288,Castillo's,Pateros,121.0673139,14.543074,Dental,Clinic
+9840131209,Avila Pharmacy,Pateros,121.0649867,14.544118,Pharmacy,Pharmacy
+13399637234,W Skin,San Juan,121.0407205,14.5946662,Specialty clinic,Clinic
+10617210850,Dental Bee,Pasay,121.0020624,14.5479942,Dental,Clinic
+13155317638,Loktao Drug Store,Pasay,121.0006379,14.537025,Pharmacy,Pharmacy
+4185603083,Mercury Drug,Manila,120.978163,14.5972716,Pharmacy,Pharmacy
+436303637,Lifemed Clinics and GB Diagnostics,Makati,121.0071205,14.5572816,General clinic,Clinic
+1859742275,South Star Drug,Mandaluyong,121.0233457,14.5896465,Pharmacy,Pharmacy
+7140697653,Childfam-Possibilities Psychosocial Services,Quezon City,121.0257386,14.63798,Specialty clinic,Clinic
+5188670121,TGP,Manila,120.9980245,14.5668852,Pharmacy,Pharmacy
+11171867623,Brightminds Early Intervention Center Inc.,Makati,121.0285181,14.5665025,Specialty clinic,Clinic
+11171902112,The Vanguard Academy,Makati,121.0422874,14.5626432,Specialty clinic,Clinic
+11171956129,Grow Center for Therapy & Learning Programs,San Juan,121.038563,14.6039854,Specialty clinic,Clinic
+11171968317,Thinkids,Quezon City,121.0339433,14.6276321,Specialty clinic,Clinic
+11171998553,Good Soil Therapy Center,Malabon,120.9844534,14.6623828,Specialty clinic,Clinic
+7140634830,Center for Family Ministries,Quezon City,121.0803533,14.6364891,Specialty clinic,Clinic
+11169732087,"Magis Creative Spaces, Inc.",Muntinlupa,121.0278624,14.4064439,General clinic,Clinic
+7140716382,New Bilibid Prison Drug Abuse Treatment and Rehabilitation Center,Muntinlupa,121.02976,14.381045,Specialty clinic,Clinic
+7140644867,Pathways Psychological Assessment and Professional Learning,Quezon City,121.0399554,14.6167764,Specialty clinic,Clinic
+7140643117,"People Dynamics, Inc.",Pasig,121.0602819,14.5818198,Specialty clinic,Clinic
+7140608259,"AAAI Assessment Psychologists, Inc.",Quezon City,121.0743899,14.6433824,Specialty clinic,Clinic
+7140622260,"Lopez Medical and X-ray Clinic, Inc.",Quezon City,121.0200459,14.6329143,Specialty clinic,Clinic
+7140683393,Pasig City Rehabilitation Center for Drug Dependents,Pasig,121.0815698,14.5590483,Specialty clinic,Clinic
+6454253886,National Center for Mental Health (Camarin Extension),Caloocan,121.04312,14.7686567,Specialty clinic,Clinic
+4245905290,,Caloocan,121.0587396,14.7520329,Pharmacy,Pharmacy
+5197661975,Klinika Bernardo,Quezon City,121.0466525,14.6280352,General clinic,Clinic
+8345260774,P. Bernardo Social Hygiene Clinic,Quezon City,121.0466538,14.6280176,General clinic,Clinic
+12642715157,TGP,Marikina,121.1248191,14.6518565,Pharmacy,Pharmacy
+11171967928,Listen to Happiness Speech Therapy Center,Quezon City,121.0603787,14.6168979,Specialty clinic,Clinic
+13097871326,Aesthetic Science Quezon City,Quezon City,121.0276207,14.6348033,Specialty clinic,Clinic
+10951208636,Pedrena Dental Clinic,Quezon City,121.0182903,14.6329432,Dental,Clinic
+11171864770,Study Pals,Quezon City,121.0737588,14.6409413,Specialty clinic,Clinic
+11171877232,Move and Think Therapy Specialists (MATTS) Manila,San Juan,121.0239342,14.6043527,Specialty clinic,Clinic
+11171935769,"Philippine Mental Health Association, Inc.",Quezon City,121.0467947,14.6379651,Specialty clinic,Clinic
+11171887581,Kids' Spot Learning and Therapy Center Inc,Parañaque,121.0200155,14.4469844,Specialty clinic,Clinic
+1263574299,TDP Drug Store,Parañaque,121.0006189,14.4744595,Pharmacy,Pharmacy
+1311929350,Floro Generics Pharmacy,Las Piñas,120.9946051,14.4605959,Pharmacy,Pharmacy
+7091751386,Las Pinas City Social Hygiene Clinic,Las Piñas,121.0134202,14.4332939,General clinic,Clinic
+1728914864,Renelah's Drug Store,Las Piñas,120.9913481,14.4404518,Pharmacy,Pharmacy
+4029438341,The Aivee Clinic,Muntinlupa,121.0345707,14.4190167,General clinic,Clinic
+1285083206,JN Pharmacy,Muntinlupa,121.043507,14.4141844,Pharmacy,Pharmacy
+4665477971,Fronda Dental Clinic,Muntinlupa,121.0467302,14.4074514,Dental,Clinic
+10091327474,The Generics Pharmacy,Quezon City,121.0639856,14.6865616,Pharmacy,Pharmacy
+1936701173,Dr. Imelda Evangelista Maternity Clinic,Pasig,121.0894903,14.5558287,General clinic,Clinic
+11171401748,Haven of Learning Tutorial and Therapy Center Co.,Quezon City,121.0548199,14.6690954,General clinic,Clinic
+10598260396,Quali-Scan,Taguig,121.0498061,14.5004204,Laboratory/diagnostic,Laboratory/diagnostic
+1067907646,Mercury Drug,Pasig,121.0745401,14.5519108,Pharmacy,Pharmacy
+640910449,Main Ave. Drugstore,Parañaque,121.0286656,14.5028565,Pharmacy,Pharmacy
+1250025496,Generika Drugstore,Parañaque,121.0286607,14.4856869,Pharmacy,Pharmacy
+404111036,Mercury Drug,Parañaque,121.0277144,14.4448756,Pharmacy,Pharmacy
+6449465604,Prime Smile,Taguig,121.0546558,14.5212231,Dental,Clinic
+10975922966,MediCard Clinic,Makati,121.0146782,14.5585433,General clinic,Clinic
+6449465590,D-J Doctor on Call,Taguig,121.0547873,14.5216237,General clinic,Clinic
+1748397815,Denteeth Dental Clinic,Las Piñas,120.9939932,14.4431282,Dental,Clinic
+3626486490,Dentacare,Pasay,120.9859115,14.5339397,Dental,Clinic
+1255073134,InterMed Healtcare,Quezon City,121.0283432,14.646921,General clinic,Clinic
+10198399100,Damayan Barangay Health Center,Quezon City,121.0147912,14.6394041,General clinic,Clinic
+1001644724,Generika Drugstore,Makati,121.0283376,14.5626572,Pharmacy,Pharmacy
+9501022922,Drueco Pharmacy,Quezon City,121.0373861,14.7219902,Pharmacy,Pharmacy
+7144543385,Our Lady of Lourdes Hospital,Manila,121.0226407,14.5949125,Specialty clinic,Clinic
+2126363196,Clinica Dela Luz,Manila,121.0185673,14.5924357,General clinic,Clinic
+7140633643,"The Family Clinic, Inc. Hospital",Manila,120.9869588,14.6142832,Specialty clinic,Clinic
+7328508989,Isidro Mendoza Health Center,Manila,121.0045606,14.5924531,General clinic,Clinic
+1415897681,Mercury Drug,Manila,120.979969,14.6322459,Pharmacy,Pharmacy
+4574914790,210 Intercon Diagnostic Center,Quezon City,120.9953512,14.6374707,General clinic,Clinic
+1279209740,Amisola Maternity Hospital,Manila,120.9781047,14.6328532,Hospital,Hospital
+7039922585,,Manila,120.9798025,14.5797017,Laboratory/diagnostic,Laboratory/diagnostic
+11171430064,Core Skills Therapy Center,Quezon City,121.0321226,14.6296741,Specialty clinic,Clinic
+1268095722,TGP,Manila,120.9882487,14.5694771,Pharmacy,Pharmacy
+7188430947,South Star Drug,Mandaluyong,121.0309938,14.5796975,Pharmacy,Pharmacy
+9949806242,Quito Dental Clinic,Caloocan,121.0177624,14.7524052,Dental,Clinic
+5746203921,Micah Clinic,Manila,120.992672,14.5728051,Hospital,Hospital
+9816815262,R.B. Jonga Medical Clinic,Manila,120.9989226,14.5725971,General clinic,Clinic
+6466250085,Philippine General Hospital Psychiatry & Behavioral Medicine Department,Manila,120.9853952,14.5789065,Specialty clinic,Clinic
+11171415722,Little House Therapy Clinic,San Juan,121.0384402,14.5989887,Specialty clinic,Clinic
+589927805,Ermin Garcia Health Center,Quezon City,121.0524197,14.626099,General clinic,Clinic
+9344493013,LRB Medical & Maternity Clinic,Caloocan,121.0444569,14.7655881,General clinic,Clinic
+9953855193,TGP,Valenzuela,120.9799027,14.6985877,Pharmacy,Pharmacy
+7140716381,Valenzuela Anti-Drug Abuse Council (VADAC),Valenzuela,120.9694237,14.6912034,Specialty clinic,Clinic
+925229092,TGP,Manila,120.9628511,14.6145258,Pharmacy,Pharmacy
+7810097185,Psych Profile Center for Psyhological Assessment Services,Quezon City,121.0517695,14.6448747,Specialty clinic,Clinic
+693234749,Fun Ranch Clinic,Pasig,121.0782776,14.5880686,General clinic,Clinic
+7039960185,Health Cube Medical Clinics,San Juan,121.051797,14.6030582,Laboratory/diagnostic,Laboratory/diagnostic
+1270332347,Mercury Drug,San Juan,121.0514254,14.6023941,Pharmacy,Pharmacy
+8044082885,City Mission / Father's House,San Juan,121.126577,14.5882,Specialty clinic,Clinic
+4574914792,Gamot Publiko,Quezon City,121.0332846,14.6132953,Pharmacy,Pharmacy
+7597529685,Lift-up Homecare Center,Marikina,121.1056356,14.6622374,Specialty clinic,Clinic
+7039846685,Marikina City HIV Satellite Treatment Hub,Marikina,121.0977204,14.6361426,General clinic,Clinic
+7325388949,Generika,Quezon City,121.0838554,14.6781663,Pharmacy,Pharmacy
+4235395189,TGP,Quezon City,121.0819644,14.6786786,Pharmacy,Pharmacy
+949366058,Well Family Clinic,Marikina,121.0907664,14.6360921,General clinic,Clinic
+7140659383,Bridgehall Community Center - Pasig,Pasig,121.0620502,14.5824354,Specialty clinic,Clinic
+255050410,Metro Drug,Pasig,121.080688,14.596071,Pharmacy,Pharmacy
+3778738908,QualiMed,Makati,121.0294571,14.5496861,General clinic,Clinic
+429694767,Galvez Clinic,Makati,121.0250021,14.5484355,General clinic,Clinic
+429697920,LSM Dental clinic,Makati,121.0241414,14.5492083,Dental,Clinic
+4169052107,Miles for Smiles Dental Health Care Service,Quezon City,121.0587822,14.6136699,Dental,Clinic
+2408396975,Mercury Drug,Manila,121.0015829,14.5861524,Pharmacy,Pharmacy
+4894589427,Ricerra Dental Place,Manila,120.9997934,14.5787926,Dental,Clinic
+6507509985,Hi Precision Diagnostics Plus,Makati,121.0364628,14.5639908,Specialty clinic,Clinic
+255071998,Rosario Specialist Clinic,Pasig,121.084831,14.59005,General clinic,Clinic
+1966221338,South Star Drug,Pasig,121.0818834,14.5697888,Pharmacy,Pharmacy
+9849410769,Generika,Pasig,121.1017793,14.5891455,Pharmacy,Pharmacy
+255067973,Mother Regina,Pasig,121.085128,14.58352,Hospital,Hospital
+1998698325,Alfonso Clinic,Pasig,121.0861052,14.5681954,Hospital,Hospital
+3397075493,South Star Drug,Pasig,121.0943243,14.5902617,Pharmacy,Pharmacy
+255059985,Valdez-Padron Clinic,Quezon City,121.039645,14.708323,General clinic,Clinic
+2939083000,Botika ng Barangay,Caloocan,121.0547877,14.7692948,Pharmacy,Pharmacy
+13200982051,Generika,Pasay,121.0109838,14.5376701,Pharmacy,Pharmacy
+9953779765,Generika,Valenzuela,120.9792944,14.698795,Pharmacy,Pharmacy
+3778717670,Mercury Drug,Quezon City,121.0591026,14.5921034,Pharmacy,Pharmacy
+318870299,Mercury Drug,Taguig,121.0636418,14.5485412,Pharmacy,Pharmacy
+5436690338,Megason Diagnostic Clinic,Taguig,121.0641608,14.5477652,Laboratory/diagnostic,Laboratory/diagnostic
+6466253685,Cardinal Santos Medical Center,San Juan,121.0459393,14.597476,Specialty clinic,Clinic
+6466253785,Amang Rodriguez Memorial Medical Center - Acute Psychiatric Unit Outpatient Department,Marikina,121.0984057,14.6360758,Specialty clinic,Clinic
+12193991210,CSM Dental Clinic,Malabon,120.9525315,14.6587471,Hospital,Hospital
+1047258797,Generika,Manila,120.983099,14.5784828,Pharmacy,Pharmacy
+11389903384,Healthway,Manila,120.9826939,14.5780018,General clinic,Clinic
+11383596978,Tooth de Care Dental Clinic,Parañaque,120.992607,14.5009489,Dental,Clinic
+11383596979,Dr. Rofien H. Ison Family Medicine Specialist,Parañaque,120.9925629,14.5010403,General clinic,Clinic
+11383596980,Nuestra Señora de Buensuceso Polyclinic and Diagnostic Center,Parañaque,120.9925711,14.50112,General clinic,Clinic
+7140626603,Ateneo Bulatao Centre,Quezon City,121.0795362,14.6416672,Specialty clinic,Clinic
+11383596986,Toothie Cutie Dental Clinic,Parañaque,120.992535,14.5013352,Dental,Clinic
+7809743889,"Assessment Analytics, Inc.",Makati,121.0181847,14.5582376,Specialty clinic,Clinic
+6602740008,Hi-Precision Diagnostics,Pasay,120.9828467,14.5309564,Laboratory/diagnostic,Laboratory/diagnostic
+11169732778,Kids in Motion Therapy Center Inc.,Taguig,121.0474025,14.5443462,Specialty clinic,Clinic
+11169725048,Chatter Therapy Center,Quezon City,121.0385397,14.670621,Specialty clinic,Clinic
+11169616751,The Learning Canvas,Quezon City,120.9974661,14.6339444,Specialty clinic,Clinic
+11169593826,"Theraserve Children's Assessment, Early Intervention and Therapy Center",Quezon City,121.0380467,14.6277729,Specialty clinic,Clinic
+11169662774,Kidswecare Pediatric Therapy Center,Quezon City,121.0214825,14.6666481,Specialty clinic,Clinic
+11169706570,"Center for Interventions Toward Development and Empowerment Through Allied Services (I.D.E.A.S.), Inc.",Taguig,121.0589247,14.5516821,Specialty clinic,Clinic
+11169513934,Goals Alabang Therapy Center Co.,Muntinlupa,121.023478,14.4260851,Specialty clinic,Clinic
+11169647084,Apple Tree Integrated School - Therapy Department,Quezon City,120.9971939,14.634169,Specialty clinic,Clinic
+11169573291,Magis Rehabilitation Clinic,Parañaque,121.0151961,14.4696006,Specialty clinic,Clinic
+11169565745,Good Kids Therapy Center,Pasay,120.9917863,14.5533666,Specialty clinic,Clinic
+7328467389,Watsons,Quezon City,121.032549,14.6394461,Pharmacy,Pharmacy
+11169497035,Stillwaters-educamp Academy Inc.,Muntinlupa,121.0268166,14.4278132,Specialty clinic,Clinic
+11164367043,Hatch Center for Sensory Play and Therapy,Mandaluyong,121.0589084,14.5853149,Specialty clinic,Clinic
+255066480,FamilyDOC,Las Piñas,120.9796043,14.451308,General clinic,Clinic
+11166895112,Speech Path,Quezon City,121.0728603,14.6336716,Specialty clinic,Clinic
+11166864852,Hope Speaks Therapy Center,Quezon City,121.0423384,14.6264758,Specialty clinic,Clinic
+11166861307,Therabilities South Inc.,Muntinlupa,121.0350847,14.4200852,Specialty clinic,Clinic
+11166853934,"Haven of Opportunities for People with Exceptionalities, inc.",Quezon City,121.0191105,14.6657435,Specialty clinic,Clinic
+11166776943,Play Plus Therapy Center,San Juan,121.0380721,14.598539,Specialty clinic,Clinic
+11166731091,Fundevmentals Therapy Center,Quezon City,121.0804564,14.6109128,Specialty clinic,Clinic
+1266288921,Watsons,Quezon City,121.079539,14.6094117,Pharmacy,Pharmacy
+6348255524,Watsons,Las Piñas,120.9853835,14.4481343,Pharmacy,Pharmacy
+11165000408,Therapeutic Intervention for Kids (THINKIDS),Quezon City,121.0339388,14.627656,Specialty clinic,Clinic
+7328467386,Heart and Lungs Diagnostic Center,Quezon City,121.0537984,14.6446238,Laboratory/diagnostic,Laboratory/diagnostic
+944882576,TGP,Manila,121.0028537,14.6016901,Pharmacy,Pharmacy
+3076961797,Dr. Lui Dental Clinic,Manila,121.0126914,14.5815136,Dental,Clinic
+2153598216,Mercury Drug,Parañaque,121.0101905,14.4556904,Pharmacy,Pharmacy
+957223867,Mercury Drug,Quezon City,121.0570041,14.6201747,Pharmacy,Pharmacy
+3597486839,Watsons,Manila,120.9944404,14.6109131,Pharmacy,Pharmacy
+7140633644,Organization Management & Development Center,Pasig,121.0593008,14.5803732,Specialty clinic,Clinic
+1688046429,TGP,Quezon City,121.0743958,14.6429245,Pharmacy,Pharmacy
+1515642476,Botica ng Barangay,Quezon City,121.0734933,14.6408741,Pharmacy,Pharmacy
+3299171853,TGP,Quezon City,121.0535054,14.6229693,Pharmacy,Pharmacy
+4271992890,Generika,Quezon City,121.0184668,14.6802268,Pharmacy,Pharmacy
+6959176897,Nephro Group of Dialysis Center,Quezon City,121.0296116,14.6528082,General clinic,Clinic
+1255128645,NSPI Dialysis Center,Quezon City,121.029599,14.6527162,General clinic,Clinic
+693234710,Mercury Drug,Pasig,121.0782258,14.5871613,Pharmacy,Pharmacy
+1285083209,K2 Drug,Muntinlupa,121.0434701,14.4141195,Pharmacy,Pharmacy
+8881489144,The Generics Pharmacy,Parañaque,121.0284258,14.4449591,Pharmacy,Pharmacy
+7140664285,Gray Matters Psychological Center,Muntinlupa,121.0257507,14.4244396,Specialty clinic,Clinic
+2166483866,Mercury Drug,Muntinlupa,121.0471513,14.4189363,Pharmacy,Pharmacy
+2166483876,RSR Dental Clinic,Muntinlupa,121.0467785,14.4189988,Dental,Clinic
+2166585772,Sevilla Dental Clinic,Muntinlupa,121.04658,14.4189623,Dental,Clinic
+2166585793,Masa-Quintos Dental Clinic,Muntinlupa,121.0464806,14.4189156,Dental,Clinic
+7140693189,Brain Wellness Center,Muntinlupa,121.043549,14.4133275,Specialty clinic,Clinic
+1298585358,TGP,Parañaque,121.0071834,14.4564646,Pharmacy,Pharmacy
+7328540596,Barangay Dasmariñas Clinic,Makati,121.0304718,14.5369756,General clinic,Clinic
+255052286,Mercury Drug,Quezon City,120.9991911,14.6232875,Pharmacy,Pharmacy
+2059284514,Mercury Drug,Quezon City,121.0843829,14.6783746,Pharmacy,Pharmacy
+5055251614,Mercury Drug,Quezon City,121.0350651,14.7012179,Pharmacy,Pharmacy
+255061305,Joson Medical Clinic,Pasig,121.081881,14.5787595,General clinic,Clinic
+1841270265,Mercury Drug,Manila,120.986888,14.6255243,Pharmacy,Pharmacy
+11146083509,"Contour Rehabilitation And Wellness, Inc.",Muntinlupa,121.044319,14.4342062,Specialty clinic,Clinic
+11143745910,A Works Therapy and Learning Center,Taguig,121.0376049,14.5227179,Specialty clinic,Clinic
+1226193393,Mercury Drug,Quezon City,121.0133966,14.6287637,Pharmacy,Pharmacy
+7328639885,Polydrug Pharmacy Inc.,Quezon City,121.0362435,14.6380979,Pharmacy,Pharmacy
+1515481491,Mercury Drug,Taguig,121.0705274,14.5290839,Pharmacy,Pharmacy
+4854372336,Mercury Drug,Caloocan,121.035215,14.7447829,Pharmacy,Pharmacy
+9941567696,Top Med,Valenzuela,120.9741355,14.6894034,Specialty clinic,Clinic
+2508375038,TGP,Las Piñas,120.9963727,14.4198798,Pharmacy,Pharmacy
+7140650988,Better Steps Psychology,Pasig,121.0659906,14.565689,Specialty clinic,Clinic
+11911867913,Sagad Barangay Health Center,Pasig,121.0793962,14.566312,General clinic,Clinic
+11167504722,Hand Therapy Ph,Muntinlupa,121.0350546,14.4219796,Specialty clinic,Clinic
+7304071092,Valenzuela City Social Hygiene Clinic,Valenzuela,120.969549,14.6917356,General clinic,Clinic
+6770000752,South Star Drug,Makati,121.0465023,14.5654148,Pharmacy,Pharmacy
+255071166,Mercury Drug,Mandaluyong,121.0263831,14.5924667,Pharmacy,Pharmacy
+4216939392,Mercury Drug,Pasig,121.0868365,14.5909564,Pharmacy,Pharmacy
+10201283318,Geneva Smile Dental Clinic,Pasay,120.9966013,14.5559019,Dental,Clinic
+4192886605,Generika,Marikina,121.1029189,14.6530719,Pharmacy,Pharmacy
+1700642531,Dr. Benjamin R. Cruz Clinic,Makati,121.0088866,14.5508279,General clinic,Clinic
+3299737967,TGP,Las Piñas,120.9956693,14.4265873,Pharmacy,Pharmacy
+1599655220,Rapa' Generics Pharmacy,Las Piñas,120.9847309,14.4419375,Pharmacy,Pharmacy
+1041008732,Mercury Drug,Manila,120.9784238,14.5801714,Pharmacy,Pharmacy
+3299737965,Odous Dunamis,Las Piñas,120.9942082,14.4314954,Dental,Clinic
+1444152871,BFRV Drugstore,Las Piñas,120.9796161,14.4417495,Pharmacy,Pharmacy
+12737619543,Novus-Renal Care,Mandaluyong,121.0501661,14.57828,Specialty clinic,Clinic
+8251935856,Dental Station,Quezon City,121.0165487,14.6408872,Dental,Clinic
+974331396,TGP,Marikina,121.1113353,14.650817,Pharmacy,Pharmacy
+7140655459,Psych Systems and Innovation,Pasig,121.0762222,14.5618795,Specialty clinic,Clinic
+7130451585,Centralle Medical,Valenzuela,120.9916359,14.7073274,General clinic,Clinic
+2661562737,Marikina Santo Niño Medical Clinic & Laboratory,Marikina,121.0944618,14.6353284,General clinic,Clinic
+600643348,CRJS Generics Pharmacy,Marikina,121.0942891,14.6355585,Pharmacy,Pharmacy
+9967731265,Perez EENT Clinic,Valenzuela,120.9572736,14.7178773,General clinic,Clinic
+10155751272,Murphy Lying-in,Quezon City,121.063301,14.6157274,Specialty clinic,Clinic
+10198399099,Damayan Lying-in Clinic,Quezon City,121.0148274,14.6394294,Specialty clinic,Clinic
+1864617052,Watsons,Pasig,121.0772098,14.5848757,Pharmacy,Pharmacy
+9949806247,Green Corner Pharmacy,Caloocan,121.0177939,14.752127,Pharmacy,Pharmacy
+4363167189,Watsons Pharmacy,Makati,121.0153631,14.5586777,Pharmacy,Pharmacy
+6614724065,Mercury Drug,Makati,121.0156227,14.5585198,Pharmacy,Pharmacy
+6274341385,iScan Diagnostic Center,Quezon City,121.0485909,14.6393681,Laboratory/diagnostic,Laboratory/diagnostic
+1728914773,BF Maternity Clinic,Las Piñas,120.9915862,14.4422958,Hospital,Hospital
+4443278691,,Manila,121.0016816,14.5880221,Pharmacy,Pharmacy
+7155365485,MVR LAB Diagnostic Center,Manila,120.9817709,14.5819439,Specialty clinic,Clinic
+10801000630,Materials Storage Facility,Manila,120.9803058,14.5738463,Specialty clinic,Clinic
+9991703362,Care Station/OB-Gyne Pedia Clinic,Parañaque,121.0089096,14.4639271,Specialty clinic,Clinic
+6466237587,UP Diliman Health Service,Quezon City,121.0709855,14.6598723,Specialty clinic,Clinic
+4697504197,Watsons,Makati,121.0123124,14.5586005,Pharmacy,Pharmacy
+8873817864,The Generics Pharmacy,Parañaque,121.0209297,14.4464138,Pharmacy,Pharmacy
+4712507289,Better Living Diagnostic and Laboratory,Parañaque,121.0377414,14.4831212,Laboratory/diagnostic,Laboratory/diagnostic
+10738517574,The Generics Pharmacy,Parañaque,121.0356739,14.4977846,Pharmacy,Pharmacy
+1669881511,Watsons,Taguig,121.0448464,14.5501454,Pharmacy,Pharmacy
+3233877596,Aimee Aguilar-Teo M.D.,Taguig,121.0444794,14.5522398,General clinic,Clinic
+7227166349,Watson's,Parañaque,121.0377268,14.4839832,Pharmacy,Pharmacy
+10717995779,Silvano Klinika Dental,Parañaque,121.0315416,14.4618696,Dental,Clinic
+255056185,Mercury Drug,Makati,121.0279034,14.5623488,Pharmacy,Pharmacy
+10281794259,Watsons,Parañaque,121.010047,14.4557199,Pharmacy,Pharmacy
+10600554979,Watsons,Taguig,121.0511539,14.4939147,Pharmacy,Pharmacy
+6449465595,,Taguig,121.0552771,14.5203757,Dental,Clinic
+6448950017,,Taguig,121.0612476,14.5174388,Dental,Clinic
+10598260398,Greyz,Taguig,121.0498061,14.5004434,Pharmacy,Pharmacy
+2282145471,Mercury Drug,Mandaluyong,121.053445,14.5820759,Pharmacy,Pharmacy
+7407633619,Detoxicare Molecular Diagnostics Laboratory,Mandaluyong,121.0328151,14.5913879,Laboratory/diagnostic,Laboratory/diagnostic
+10022376159,South Star Drug,Taguig,121.0738152,14.5217352,Pharmacy,Pharmacy
+1278908781,Mercury Drug,Manila,120.9832716,14.5986372,Pharmacy,Pharmacy
+1913725443,KC Dental,Manila,120.9833142,14.5995987,Dental,Clinic
+1974746071,Generic Pharmacy,Manila,120.9855206,14.6027759,Pharmacy,Pharmacy
+4177513036,K2 Drugs,Manila,120.9848066,14.6005824,Pharmacy,Pharmacy
+286653629,Mercury Drug,Manila,120.9837583,14.5979214,Pharmacy,Pharmacy
+1277126296,TGP,Taguig,121.0605753,14.4887279,Pharmacy,Pharmacy
+10018773456,The Generics Pharmacy,Taguig,121.0608159,14.4887349,Pharmacy,Pharmacy
+255062285,Watsons,Pasig,121.0639868,14.5727958,Pharmacy,Pharmacy
+10269023743,D. G. Pharmacy,Taguig,121.0537607,14.5053801,Pharmacy,Pharmacy
+6899531485,Linson Pharmacy,Taguig,121.0535272,14.5134085,Pharmacy,Pharmacy
+11169600199,Kids World Integrated School,San Juan,121.0319628,14.6010926,Specialty clinic,Clinic
+6975522485,"Editha Sia Jose Zarragoza, DMD",Quezon City,121.0666981,14.7260469,Dental,Clinic
+7130444986,Starmed Diagnostic Services Inc.,Quezon City,121.0494621,14.6442816,Laboratory/diagnostic,Laboratory/diagnostic
+10170284039,Escosia Dental Clinic,Manila,121.0023186,14.565357,Dental,Clinic
+3638708454,Intercon Diagnostic Lab,Quezon City,121.0013813,14.6339065,Laboratory/diagnostic,Laboratory/diagnostic
+3578952904,Almeguia-Castro Dental Clinic,Marikina,121.121956,14.6416848,Dental,Clinic
+9471911073,Candido-Matus Pharmacy,Valenzuela,120.9793025,14.6993977,Pharmacy,Pharmacy
+11171941065,"Independent Living Learning Centre, Inc.",Mandaluyong,121.036796,14.5781131,Specialty clinic,Clinic
+3145109830,Peregrine Eye and Laser Institute,Makati,121.030931,14.5606709,General clinic,Clinic
+7123901186,American Out Patient Clinic,Manila,120.973162,14.592982,General clinic,Clinic
+6380993969,Magnaye Medical Clinic,Taguig,121.0599806,14.4887123,General clinic,Clinic
+2674513587,TGP,Quezon City,121.0584952,14.634589,Pharmacy,Pharmacy
+6240897082,Mercury Drug,Marikina,121.1221601,14.6415185,Pharmacy,Pharmacy
+5126232937,Watsons,Marikina,121.1221756,14.6419136,Pharmacy,Pharmacy
+12832943732,Chiropractic First,Pasay,120.9813528,14.5364122,Specialty clinic,Clinic
+7140670661,Shepherd Drug Rehabilitation Center - Quezon City,Quezon City,121.0329082,14.6406665,Specialty clinic,Clinic
+6546865485,TGP,Quezon City,121.0713969,14.6931904,Pharmacy,Pharmacy
+5197290287,Mercury Drug,Quezon City,121.0470809,14.7397118,Pharmacy,Pharmacy
+12062253783,Fairmed,Quezon City,121.0654603,14.7067287,General clinic,Clinic
+255062920,Mercury Drug,Mandaluyong,121.0512446,14.578589,Pharmacy,Pharmacy
+7091766887,Health Cube,Mandaluyong,121.03298,14.5915633,Laboratory/diagnostic,Laboratory/diagnostic
+7092918086,Mercury Drug,Quezon City,121.0823176,14.6776532,Pharmacy,Pharmacy
+10137317151,"Advanced Hyperbaric Life-Support, Incorporated",Mandaluyong,121.0328262,14.5914066,General clinic,Clinic
+10125188479,Best Tooth Forward,Quezon City,121.0693889,14.7357064,Dental,Clinic
+1340926785,South Star Drug,Pasig,121.0852723,14.5764567,Pharmacy,Pharmacy
+9031355326,Oida Dental Clinic,Quezon City,121.0614185,14.7107887,Dental,Clinic
+7129231085,A. J. Maximo Social Hygiene Clinic,Quezon City,121.0367603,14.7206926,General clinic,Clinic
+10096733228,Octarine Dialysis Center,Quezon City,121.0679963,14.70214,Specialty clinic,Clinic
+10096541945,J. D. L. Alvarez Dental Clinic,Quezon City,121.0854798,14.6864228,Dental,Clinic
+10096541943,The Generics Pharmacy,Quezon City,121.0855688,14.6864196,Pharmacy,Pharmacy
+7512898389,Mercury Drug,Quezon City,121.0646483,14.6215995,Pharmacy,Pharmacy
+696288804,Tata Roque Generic Drugstore,Pasig,121.092612,14.621681,Pharmacy,Pharmacy
+8684743887,The Generics Pharmacy,Quezon City,121.0687539,14.6696392,Pharmacy,Pharmacy
+10115441732,,Quezon City,121.0360229,14.7219883,Dental,Clinic
+2594779317,AF Holy Spirit Clinic,Quezon City,121.084352,14.6866662,General clinic,Clinic
+3472637165,Dela Torre Dental Clinic,Quezon City,121.0855714,14.6865259,Dental,Clinic
+10096541964,,Quezon City,121.0860495,14.6862794,Pharmacy,Pharmacy
+10096541940,Emmylou & Miko,Quezon City,121.0852565,14.6864128,Pharmacy,Pharmacy
+7278748585,Vian Family Hospital II,Quezon City,121.021062,14.682847,Hospital,Hospital
+2080614725,South Star Drug,Taguig,121.069791,14.5298264,Pharmacy,Pharmacy
+589927813,Mercury Drug,Quezon City,121.055596,14.623899,Pharmacy,Pharmacy
+10055025555,Great Shepherd Ultrasound & Medical Health Services,Quezon City,121.0431039,14.6944944,Laboratory/diagnostic,Laboratory/diagnostic
+13454396036,Meds Go,Mandaluyong,121.055046,14.579736,Pharmacy,Pharmacy
+10044026654,D. D. Velasco-Galgana,Quezon City,121.0175103,14.6786863,Specialty clinic,Clinic
+7144610685,Dear Future Self,San Juan,121.0279346,14.6013105,Specialty clinic,Clinic
+8735303529,TGP,Valenzuela,120.989331,14.7392264,Pharmacy,Pharmacy
+9955776798,,Las Piñas,120.9835645,14.4419416,General clinic,Clinic
+10264683448,"Premier 101 Ear, Nose, Throat, Head, and Neck Surgery Center",Valenzuela,120.9577547,14.708854,Specialty clinic,Clinic
+8943184246,Goodmed Pharmacy,Pasig,121.0605703,14.5884061,Pharmacy,Pharmacy
+2503063611,Valderrama Clinic,Las Piñas,121.0085287,14.4374917,General clinic,Clinic
+4143979201,Mercury Drug,Las Piñas,120.9983306,14.4435498,Pharmacy,Pharmacy
+3578952590,Dentistdedette,Marikina,121.1221162,14.6405214,Dental,Clinic
+12020079141,TGP,Valenzuela,120.9523462,14.6976388,Pharmacy,Pharmacy
+11172006304,Children's Therapy Hub,Marikina,121.1275573,14.6395157,Specialty clinic,Clinic
+10180120117,Lakambini,Pasay,120.9966193,14.5558224,Laboratory/diagnostic,Laboratory/diagnostic
+11106968843,Empire Dental PH,Quezon City,121.0220229,14.6654922,Dental,Clinic
+600643344,Santos Clinic and Pharmacy,Marikina,121.0946759,14.6345072,Pharmacy,Pharmacy
+696289287,Santos Dental Clinic,Marikina,121.0947621,14.6344207,Dental,Clinic
+4034184094,TGP,Pasig,121.1048677,14.6050745,Pharmacy,Pharmacy
+3945155762,TGP,Pasay,120.9971503,14.5547786,Pharmacy,Pharmacy
+452375403,Watsons,Makati,121.0283667,14.5621262,Pharmacy,Pharmacy
+416825210,Olga,Marikina,121.092368,14.6220895,Dental,Clinic
+1599510849,Mercury Drug,Quezon City,121.0800018,14.604077,Pharmacy,Pharmacy
+1576882420,Mercury Drug,Quezon City,121.0786169,14.6078263,Pharmacy,Pharmacy
+2654195049,Watsons,Pasay,120.9813636,14.5388308,Pharmacy,Pharmacy
+9905385032,TGP,Manila,120.9801484,14.6000383,Pharmacy,Pharmacy
+13502768466,Southstar Drug,Quezon City,121.0836609,14.6976746,Pharmacy,Pharmacy
+9828546797,Smile Craft Dental Center,Mandaluyong,121.0273739,14.5951176,Dental,Clinic
+13502768467,Wonderful Smile Dental Clinic,Quezon City,121.0837424,14.6976506,Dental,Clinic
+1748397818,CJ Rueda Dental Clinic,Las Piñas,120.9939772,14.4422692,Dental,Clinic
+2126363181,Dr. Aguillar Pharmacy,Manila,121.0191929,14.5921146,Pharmacy,Pharmacy
+2322926246,Mother's Drugstore,Manila,120.9841281,14.6065378,Pharmacy,Pharmacy
+2394630864,Lubiran Pharmacy,Manila,121.0180145,14.5931966,Pharmacy,Pharmacy
+2126363189,St. Francis Pharmacy,Manila,121.0204873,14.590796,Pharmacy,Pharmacy
+1038225299,Transnational Medical & Diagnostic Center,Manila,120.9759764,14.5893445,General clinic,Clinic
+255061867,Casual General Hospital,Quezon City,121.070637,14.7370013,Hospital,Hospital
+6778049775,Watsons,Taguig,121.0519196,14.5526778,Pharmacy,Pharmacy
+255059930,Lizardo Childrens Clinic,Pasig,121.0825092,14.5778748,General clinic,Clinic
+2918692519,TGP,Muntinlupa,121.0465041,14.4071627,Pharmacy,Pharmacy
+757470535,Tokyo Health Clinic Alabang,Muntinlupa,121.0272184,14.4242479,General clinic,Clinic
+11171940618,Therabilities Inc,Mandaluyong,121.0565874,14.5790563,Specialty clinic,Clinic
+1201346616,Watsons,Quezon City,121.0162011,14.6402127,Pharmacy,Pharmacy

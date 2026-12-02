@@ -1,0 +1,4 @@
+osm_id,name,amenity,healthcare,healthcare.speciality,lon,lat,lgu,lgu_method,embo_border_flag,norm_name,lgu_clean,dedup_flag,duplicate_of_idx
+11166766004,Learning Train Center,,speech_therapist;occupational_therapist,,121.0786521,14.6080786,Quezon City,original,False,learning train center,Quezon City,True,341.0
+11172006322,A.I. Abilities and Intelligences Therapy Center,,speech_therapist;occupational_therapist,,121.0629456,14.7092435,Quezon City,original,False,a.i. abilities and intelligences therapy center,Quezon City,True,301.0
+8346330038,Health Cube,clinic,,,121.0329763,14.5915504,Mandaluyong,original,False,health cube,Mandaluyong,True,665.0
