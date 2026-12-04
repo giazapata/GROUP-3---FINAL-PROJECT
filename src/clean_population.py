@@ -4,17 +4,17 @@ import pandas as pd
 
 
 def clean_lgu_name(name: str) -> str:
-    """Strip footnote digits, 'CITY OF' prefix, and 'CITY' suffix; apply Title Case while preserving ñ."""
+    """Strip footnote digits, 'CITY OF' prefix, and 'CITY' suffix (except Quezon City)."""
     s = str(name).strip()
     s = re.sub(r"\s*\d+\s*$", "", s)
     s = re.sub(r"^CITY\s+OF\s+", "", s, flags=re.IGNORECASE)
-    s = re.sub(r"\s+CITY$", "", s, flags=re.IGNORECASE)
+    if s.upper() != "QUEZON CITY":
+        s = re.sub(r"\s+CITY$", "", s, flags=re.IGNORECASE)
     return s.strip().title()
-
 
 def clean_population(
     raw_path: str | Path = "data/raw/ncr_population_annual_pgr_raw.csv",
-    out_path: str | Path = "data/clean/pop_clean.csv",
+    out_path: str | Path = "data/interim/pop_clean.csv",
 ) -> pd.DataFrame:
     df = pd.read_csv(raw_path, header=None, encoding="utf-8")
 
@@ -61,8 +61,5 @@ def clean_population(
 
 
 if __name__ == "__main__":
-    cleaned = clean_population(
-        raw_path="ncr_population_annual_pgr_raw.csv",
-        out_path="pop_clean.csv",
-    )
+    cleaned = clean_population()
     print(cleaned.to_string(index=False))
