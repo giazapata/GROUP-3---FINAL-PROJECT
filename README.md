@@ -3,8 +3,7 @@
 - **Course & Section:** 2DSA1 — Group 3
 - **Repository URL:** https://github.com/giazapata/GROUP-3---FINAL-PROJECT
 - **Repository Visibility & Access:** Private repository with Collaborator/Read access granted to the course instructor (`giazapata/GROUP-3---FINAL-PROJECT`).
-- **Final Submission Commit SHA:** `<PASTE_FINAL_COMMIT_SHA_HERE>` *(retrieve via `git rev-parse HEAD` on `main` after final merge)*
-
+- **Final Submission Commit SHA:** 484883406e4c206f284478ebc7a43f2b54b2be1a
 ---
 
 ## 1. Problem Statement & Research Questions
@@ -165,7 +164,7 @@ Run all **67 unit and integration tests** across the 7 test modules in `tests/`:
 python -m pytest -v
 ```
 
-Expected result: `67 passed` (`100%` passing).
+Expected result: `68 passed` (`100%` passing).
 
 ---
 
