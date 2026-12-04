@@ -144,6 +144,30 @@ def compute_service_mix_shares(df: pd.DataFrame) -> pd.DataFrame:
     return out
 
 
+def compute_colocation_spearman(
+    df: pd.DataFrame,
+    x_col: str = "pharmacy_per_10k",
+    y_col: str = "clinic_per_10k",
+    exclude_lgus: set[str] | None = None,
+) -> dict[str, float | int]:
+    """Spearman rank correlation between two density columns (RQ3, descriptive).
+
+    Ranks use average ties (Navotas and Malabon tie at 0 pharmacy density),
+    then Pearson correlation is taken on the ranks. Returns rho and n for all
+    LGUs and, if exclude_lgus is given, for the remaining LGUs.
+    """
+
+    def _rho(sub: pd.DataFrame) -> float:
+        return float(sub[x_col].rank(method="average").corr(sub[y_col].rank(method="average")))
+
+    result: dict[str, float | int] = {"rho_all": _rho(df), "n_all": int(len(df))}
+    if exclude_lgus:
+        kept = df[~df["lgu"].isin(exclude_lgus)]
+        result["rho_excl_flagged"] = _rho(kept)
+        result["n_excl_flagged"] = int(len(kept))
+    return result
+
+
 def run_integrate_analyze(
     fac_clean_path: str | Path = "data/processed/fac_clean.csv",
     pop_clean_path: str | Path = "data/interim/pop_clean.csv",
@@ -159,9 +183,13 @@ def run_integrate_analyze(
 
     fac_df = pd.read_csv(fac_file)
     pop_df = pd.read_csv(pop_file)
-    lgu_key_map = {"Quezon City": "Quezon"}
-    fac_df["lgu"] = fac_df["lgu"].astype(str).str.strip().replace(lgu_key_map)
-    pop_df["lgu"] = pop_df["lgu"].astype(str).str.strip().replace(lgu_key_map)
+
+    # Both tables already use the canonical LGU names (e.g. "Quezon City"), so no
+    # renaming is done here. Strip whitespace only, then fail loudly on any mismatch.
+    fac_df["lgu"] = fac_df["lgu"].astype(str).str.strip()
+    pop_df["lgu"] = pop_df["lgu"].astype(str).str.strip()
+    unmatched = set(fac_df["lgu"]) - set(pop_df["lgu"])
+    assert not unmatched, f"Facility LGUs missing from population table: {unmatched}"
 
     # Drop name, lon, and lat before final LGU analysis
     fac_df = fac_df.drop(columns=["name", "lon", "lat"], errors="ignore")
@@ -214,6 +242,7 @@ def run_integrate_analyze(
     assert master["total_n"].sum() == len(fac_df), (
         f"Expected total_n sum {len(fac_df)}, got {master['total_n'].sum()}"
     )
+    assert "Quezon City" in set(master["lgu"]), "Quezon City missing from lgu_master"
 
     out_file = Path(out_path)
     out_file.parent.mkdir(parents=True, exist_ok=True)
