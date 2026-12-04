@@ -62,3 +62,12 @@ def test_missing_input_raises_file_not_found(tmp_path):
             pop_clean_path="data/interim/pop_clean.csv",
             out_path=tmp_path / "out.csv",
         )
+
+def test_lgu_master_keeps_quezon_city():
+    master = pd.read_csv("data/processed/lgu_master.csv")
+    lgus = set(master["lgu"])
+    assert "Quezon City" in lgus
+    assert "Quezon" not in lgus
+    row = master.loc[master["lgu"] == "Quezon City"].iloc[0]
+    assert row["total_n"] == 159
+    assert row["pop_2024"] == 3084270
