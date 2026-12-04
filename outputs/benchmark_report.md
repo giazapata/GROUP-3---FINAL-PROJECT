@@ -6,11 +6,11 @@
 
 | Operation | NumPy (ms) | Python loop (ms) | Speedup | Equivalent |
 |---|---|---|---|---|
-| Pairwise distance matrix | 3.64 | 86.55 | 24x | True |
-| Close-pair count (<=0.0003 deg) | 2.22 | 9.26 | 4x | True |
+| Pairwise distance matrix | 5.49 | 101.39 | 18x | True |
+| Close-pair count (<=0.0003 deg) | 4.25 | 9.56 | 2x | True |
 
 ## Is optimization warranted?
-The vectorized version is faster for both operations and finishes in about 3.6 ms at n = 728. It is kept because it is shorter, verified equivalent, and uses the NumPy broadcasting the project requires. Further optimization (KD-tree, chunking) is not warranted at this size: even the loop version completes in well under a few seconds.
+The vectorized version is faster for both operations and finishes in about 5.5 ms at n = 728. It is kept because it is shorter, verified equivalent, and uses the NumPy broadcasting the project requires. Further optimization (KD-tree, chunking) is not warranted at this size: even the loop version completes in well under a few seconds.
 
 ## Limitations
 - The n x n matrix uses O(n^2) memory (about 4.2 MB at n = 728); much larger data would need chunking or a spatial index such as a KD-tree.
