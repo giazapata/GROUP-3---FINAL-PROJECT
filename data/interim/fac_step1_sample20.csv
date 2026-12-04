@@ -1,0 +1,21 @@
+osm_id,name,amenity,healthcare,healthcare.speciality,addr.city,addr.full,lon,lat
+25583862,Mercury Drug,pharmacy,pharmacy,,Makati,,121.0038035,14.5562011
+1377246270,,pharmacy,,,Pasig,,121.0787653,14.5735035
+9847587553,Springside Pharmacy,pharmacy,,,Taguig,,121.0824238,14.5309722
+11934794176,Generika,pharmacy,pharmacy,,Makati,,121.0452342,14.5645121
+9845766687,eHealthPlus,pharmacy,,,Taguig,,121.0794769,14.5431641
+9867210872,Crispina Rivera Birthing Home,,midwife,,Taguig,,121.0647353,14.5031758
+2478720259,TGP,pharmacy,pharmacy,,Parañaque,,120.990819,14.4991524
+2478720262,Generika,pharmacy,pharmacy,,Parañaque,,120.9911283,14.4997576
+255066475,Mercury Drug,pharmacy,pharmacy,,Quezon City,,121.0195292,14.6581438
+255063251,Morales Childrens Clinic,clinic,,,Pasig,,121.0823562,14.5780048
+255065517,Mercury Drug;Phở Hòa,pharmacy;restaurant,pharmacy,,Mandaluyong,,121.0445019,14.5879978
+9794624205,Lachica Dental Clinic,dentist,,,Parañaque,,121.0384453,14.5024409
+8490932319,Mapulang Lupa Lying-in Clinic,,birthing_centre,maternity,Valenzuela,,121.0006444,14.7022143
+929097000,Mercury Drug,pharmacy,pharmacy,,Pateros,,121.0679731,14.5445792
+4352138103,,dentist,dentist,,Pasig,,121.0864697,14.5914089
+1044981536,Mercury Drug,pharmacy,pharmacy,,Manila,,120.9842678,14.5825728
+7744555986,Mercury Drug,pharmacy,pharmacy,,Caloocan,,121.0588081,14.7566595
+408774937,V. V. Dental Clinic,dentist,dentist,,Quezon City,,121.0744152,14.6425707
+429812189,Mercury Drug,pharmacy,pharmacy,,Makati,,121.0205304,14.5510847
+501555348,Mercury Drug,pharmacy,pharmacy,,Manila,,120.976329,14.6199093
