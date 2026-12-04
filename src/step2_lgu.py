@@ -2,8 +2,21 @@
 
 from pathlib import Path
 import pandas as pd
-
 from src.spatial_utils import flag_embo_border, in_ncr_bounds, nearest_labeled_lgu
+
+try:
+    from src.logging_config import get_logger
+except ImportError:
+    import logging
+
+    def get_logger(name: str):
+        logging.basicConfig(
+            level=logging.INFO,
+            format="%(asctime)s | %(levelname)-8s | %(name)s | %(message)s",
+        )
+        return logging.getLogger(name)
+    
+logger = get_logger(__name__)
 
 # Exact 17 canonical LGU names (must match Member 3's pop_clean.csv)
 CANONICAL_LGUS = {
@@ -73,7 +86,6 @@ def _extract_lgu_from_addr_full(addr_full):
     if pd.isna(addr_full):
         return None
     text = str(addr_full).lower()
-    # Avoid matching 'metro manila' as 'Manila' unless 'manila' appears separately
     text_clean = text.replace("metro manila", "")
     for keyword, canonical in ADDR_FULL_KEYWORDS:
         if keyword in text_clean:
@@ -84,6 +96,7 @@ def _extract_lgu_from_addr_full(addr_full):
 def standardize_lgu(df: pd.DataFrame) -> pd.DataFrame:
     """Clean, filter, and impute LGU names for the NCR facilities dataset."""
     out = df.copy()
+    logger.info("Starting Step 2 LGU standardization on %d rows.", len(out))
 
     # 1. Copy addr.city into lgu and initialize provenance column
     out["lgu"] = out["addr.city"].astype("object")
@@ -91,7 +104,9 @@ def standardize_lgu(df: pd.DataFrame) -> pd.DataFrame:
 
     # 2. Remove the 3 out-of-NCR "San Juan Batangas" rows (731 -> 728)
     batangas_mask = out["lgu"].astype(str).str.strip().str.lower() == "san juan batangas"
+    removed_count = int(batangas_mask.sum())
     out = out.loc[~batangas_mask].copy().reset_index(drop=True)
+    logger.info("Removed %d out-of-NCR Batangas rows; %d rows remaining.", removed_count, len(out))
 
     # 3. Verify "Filinvest" by coordinates (Muntinlupa/Alabang area) before assigning
     filinvest_mask = out["lgu"] == "Filinvest"
@@ -112,6 +127,7 @@ def standardize_lgu(df: pd.DataFrame) -> pd.DataFrame:
     variant_mask = out["lgu"].isin(LGU_VARIANT_MAP.keys())
     out.loc[variant_mask, "lgu"] = out.loc[variant_mask, "lgu"].map(LGU_VARIANT_MAP)
     out.loc[variant_mask, "lgu_method"] = "variant_map"
+    logger.info("Standardized %d LGU variant entries.", int((out["lgu_method"] == "variant_map").sum()))
 
     # 5. Impute blank cities: Tier 1 (addr.full) -> Tier 2/3 (nearest neighbor)
     missing_mask = out["lgu"].isna() | (out["lgu"].astype(str).str.strip() == "")
@@ -120,8 +136,8 @@ def standardize_lgu(df: pd.DataFrame) -> pd.DataFrame:
         found_idx = parsed.dropna().index
         out.loc[found_idx, "lgu"] = parsed.loc[found_idx]
         out.loc[found_idx, "lgu_method"] = "addr_full"
+        logger.info("Imputed %d blank cities from addr.full.", len(found_idx))
 
-    # Remaining blanks -> nearest labeled LGU using vectorized NumPy
     still_missing = out["lgu"].isna() | (out["lgu"].astype(str).str.strip() == "")
     if still_missing.any():
         labeled = out.loc[~still_missing]
@@ -133,11 +149,13 @@ def standardize_lgu(df: pd.DataFrame) -> pd.DataFrame:
         )
         out.loc[still_missing, "lgu"] = imputed
         out.loc[still_missing, "lgu_method"] = "nearest_neighbor"
+        logger.info("Imputed %d blank cities via nearest_neighbor.", int(still_missing.sum()))
 
     # 6. Assert all points are in NCR bounds and flag EMBO border points
     if not in_ncr_bounds(out["lon"], out["lat"]).all():
         raise ValueError("One or more facilities fall outside NCR bounding box.")
     out["embo_border_flag"] = flag_embo_border(out["lon"], out["lat"])
+    logger.info("Flagged %d facilities in the Makati-Taguig EMBO border zone.", int(out["embo_border_flag"].sum()))
 
     # 7. Drop raw address columns and run handoff assertions
     out = out.drop(columns=["addr.city", "addr.full"])
@@ -147,6 +165,7 @@ def standardize_lgu(df: pd.DataFrame) -> pd.DataFrame:
     unknown_lgus = set(out["lgu"].unique()) - CANONICAL_LGUS
     assert not unknown_lgus, f"Non-canonical LGUs found: {unknown_lgus}"
 
+    logger.info("Step 2 handoff assertions passed (728 rows, 0 null LGUs).")
     return out
 
 
@@ -159,6 +178,7 @@ def run_step2(
     result = standardize_lgu(df)
     Path(output_path).parent.mkdir(parents=True, exist_ok=True)
     result.to_csv(output_path, index=False)
+    logger.info("Saved Step 2 output to %s.", output_path)
     return result
 
 
